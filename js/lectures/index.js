@@ -7,6 +7,8 @@ import { lecture7 } from './lecture7.js';
 import { lecture8 } from './lecture8.js';
 import { lecture9 } from './lecture9.js';
 import { lecture10 } from './lecture10.js';
+import { lecture11 } from './lecture11.js';
+import { lecture12 } from './lecture12.js';
 export const allLectures = [
     lecture1,
     lecture2,
@@ -16,5 +18,7 @@ export const allLectures = [
     lecture7,
     lecture8,
     lecture9,
-    lecture10
+    lecture10,
+    lecture11,
+    lecture12
 ];
