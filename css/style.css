@@ -375,18 +375,29 @@ button:focus-visible {
     font-variant-numeric: tabular-nums;
 }
 
+/* The strip holds up to 12 lecture segments: one row on wide screens,
+   two even rows of six on phones so the numbers never squeeze or overlap. */
 .lecture-seekbar {
-    display: flex;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 6px;
     width: 100%;
     min-width: 0;
+}
+
+@media (min-width: 600px) {
+    .lecture-seekbar {
+        display: flex;
+        align-items: stretch;
+        flex-wrap: nowrap;
+    }
 }
 
 .seek-segment {
     position: relative;
     flex: 1;
     min-width: 0;
+    container-type: inline-size;
     height: 40px;
     padding: 0 4px;
     border-radius: 12px;
@@ -479,6 +490,21 @@ button:focus-visible {
 .seek-pct {
     font-size: 11px;
     opacity: 0.85;
+}
+
+/* Drop the % label when a box is too narrow to hold it, whatever the count */
+@container (max-width: 44px) {
+    .seek-pct {
+        display: none;
+    }
+}
+
+/* Keep two-digit numbers whole when the boxes get really tight */
+@container (max-width: 38px) {
+    .seek-label {
+        font-size: 11.5px;
+        gap: 2px;
+    }
 }
 
 @media (max-width: 440px) {
