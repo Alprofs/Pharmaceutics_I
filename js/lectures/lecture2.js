@@ -1,7 +1,7 @@
 export const lecture2 = {
     "id": "lec2",
-    "title_en": "Lecture 2: Pharmaceutical Solutions",
-    "title_ar": "المحاضرة 2 : المحاليل الصيدلانية",
+    "title_en": "Lecture 3: Pharmaceutical Solutions",
+    "title_ar": "المحاضرة 3 : المحاليل الصيدلانية",
     "questions": [
         // ==================== Classes & Routes ====================
         {

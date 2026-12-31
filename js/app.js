@@ -136,8 +136,10 @@ function lectureProgressSummary(lecIdx) {
 }
 
 function getLectureNumber(lec, index) {
+    const range = (lec.title_en || '').match(/Lecture\s*(\d+)\s*(?:&|and)\s*(\d+)/i);
+    if (range) return '\u2066' + range[1] + '&' + range[2] + '\u2069';
     const m = (lec.title_en || '').match(/Lecture\s*(\d+)/i);
-    return m ? m[1] : String(index + 1);
+    return m ? m[1] : String(index + 2);
 }
 
 /* ===== التهيئة وربط الأحداث ===== */
