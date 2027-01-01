@@ -433,15 +433,15 @@ export const lecture1 = {
         },
         {
             id: "q36",
-            info_en: "A syrup becomes self-preserved against microbial growth when the sucrose concentration reaches 85% w/v or higher due to negligible free water.",
-            info_ar: "يكون الشراب محفوظاً ذاتياً ضد نمو الميكروبات بمجرد أن يصل تركيز السكروز إلى 85% وزن/حجم أو أكثر لعدم توفر ماء حر كافٍ.",
-            q_en: "A syrup is *self-preserved* once the sucrose concentration is:",
-            q_ar: "يكون الشراب *محفوظاً ذاتياً* بمجرد أن يصل تركيز السكروز إلى:",
-            opts_en: ["50% w/w or higher.", "60% w/w or higher.", "65% w/w or higher.", "85% w/v or higher."],
-            opts_ar: ["50% وزن/وزن أو أعلى.", "60% وزن/وزن أو أعلى.", "65% وزن/وزن أو أعلى.", "85% وزن/حجم أو أعلى."],
-            correct: 3,
-            note_en: "At 85% w/v (like Simple Syrup USP), there is not enough free water for microbial growth.",
-            note_ar: "عند تركيز 85% وزن/حجم، لا يتبقى ماء حر كافٍ لنمو الميكروبات، فيعمل كمادة حافظة ذاتية."
+            info_en: "65% w/w is the minimum sucrose concentration for a syrup to be self-preserving without a preservative; it is the same concentration as 85% w/v (Syrup USP 85% w/v, Syrup BP 66.7% w/w).",
+            info_ar: "65% وزن/وزن هي الحد الأدنى لتركيز السكروز ليكون الشراب محفوظاً ذاتياً بدون مادة حافظة، وهي نفس التركيز 85% وزن/حجم (Syrup USP 85% w/v، وSyrup BP 66.7% w/w).",
+            q_en: "The *MINIMUM* sucrose concentration at which a syrup is self-preserving without a preservative is:",
+            q_ar: "الحد الأدنى لتركيز السكروز الذي يكون عنده الشراب *محفوظاً ذاتياً* بدون مادة حافظة هو:",
+            opts_en: ["50% w/w", "60% w/w", "65% w/w", "85% w/w"],
+            opts_ar: ["50% وزن/وزن", "60% وزن/وزن", "65% وزن/وزن", "85% وزن/وزن"],
+            correct: 2,
+            note_en: "65% w/w is the minimum sucrose concentration for a syrup to be self-preserving without a preservative, and 65% w/w is the same concentration as 85% w/v (Syrup USP 85% w/v, Syrup BP 66.7% w/w).",
+            note_ar: "65% وزن/وزن هي الحد الأدنى لتركيز السكروز ليكون الشراب محفوظاً ذاتياً بدون مادة حافظة، وهي نفس التركيز 85% وزن/حجم (Syrup USP 85% w/v، وSyrup BP 66.7% w/w)."
         },
         {
             id: "q37",
