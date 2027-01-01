@@ -213,6 +213,7 @@ function renderQuestion() {
     const hint = document.getElementById('hint-content');
     hint.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
     hint.textContent = q.hint[currentLang];
+    document.getElementById('hint-box').style.display = q.hint[currentLang] ? 'block' : 'none';
 
     document.getElementById('prev-btn').disabled = currentIndex === 0;
     document.getElementById('next-btn').disabled = currentIndex === total - 1;
