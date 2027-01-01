@@ -1158,3 +1158,6 @@ body {
 #ans-box { margin-top: 14px; border-color: #1CB0F6; }
 #ans-box .rev-flip-body { white-space: normal; overflow: visible; }
 .hint-body { white-space: normal; }
+
+/* Flex children of the scroll body must not be shrunk by the column layout */
+.quiz-scroll-body > * { flex-shrink: 0; }
