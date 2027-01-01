@@ -435,8 +435,8 @@ questions: [
         info_en: "Among oral suspensions shown in the lecture, Fluconazole (Derocon) is an antifungal, Amoxicillin is an antibiotic, and Antacid suspension is used for acid relief.",
         info_ar: "من أمثلة المعلقات الفموية في المحاضرة: فلوكونازول (ديروكون) مضاد للفطريات، أموكسيسيلين مضاد حيوي، ومعلق مضاد الحموضة.",
 
-        q_en: "Which drug is presented in the lecture as an oral antifungal suspension?",
-        q_ar: "أي دواء ورد في المحاضرة كمثال على معلق فموي مضاد للفطريات (Antifungal)؟",
+        q_en: "Which of the following drugs is used as an oral antifungal suspension?",
+        q_ar: "أي من الأدوية التالية يُستخدم كمعلق فموي مضاد للفطريات (Antifungal)؟",
 
         opts_en: [
             "Paracetamol",
@@ -491,8 +491,8 @@ questions: [
         info_en: "Selenium Sulfide Topical Suspension USP (2.5% Lotion) is used as a topical anti-dandruff preparation.",
         info_ar: "معلق كبريتيد السيلينيوم الموضعي بتركيز 2.5% (غسول) يُستخدم كمستحضر موضعي مضاد للقشرة (Anti-dandruff).",
 
-        q_en: "What is the therapeutic indication and concentration of Selenium Sulfide Topical Suspension shown in the lecture?",
-        q_ar: "ما الاستخدام العلاجي وتركيز معلق كبريتيد السيلينيوم الموضعي المذكور في المحاضرة؟",
+        q_en: "Selenium sulfide topical suspension is used for which indication, and at what concentration?",
+        q_ar: "ما الاستخدام العلاجي لمعلق كبريتيد السيلينيوم الموضعي، وبأي تركيز؟",
 
         opts_en: [
             "Oral antacid, 1%",
@@ -1057,8 +1057,8 @@ questions: [
         info_en: "Stokes equation is written as v = g d^2 (p1 - p2) / (18 η), where v is sedimentation velocity, d is particle diameter, p1 is particle density, p2 is medium density, and η is medium viscosity.",
         info_ar: "تُكتب معادلة ستوكس: v = g d^2 (p1 - p2) / (18 η)، حيث v سرعة الترسيب، d قطر الجسيم، p1 كثافة الجسيم، p2 كثافة الوسط، وη لزوجة الوسط.",
 
-        q_en: "Which formula correctly represents Stokes equation as presented in the lecture?",
-        q_ar: "أي صيغة تمثل معادلة ستوكس بشكل صحيح كما وردت في المحاضرة؟",
+        q_en: "Which formula correctly represents Stokes equation?",
+        q_ar: "أي صيغة تمثل معادلة ستوكس بشكل صحيح؟",
 
         opts_en: [
             "v = g d (p1 - p2) / (18 η)",

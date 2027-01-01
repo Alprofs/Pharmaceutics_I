@@ -179,8 +179,8 @@ questions: [
         info_en: "Liquid ingredients and final volume adjustment occur near the end of suspension compounding, prior to final bottling.",
         info_ar: "تُضاف المكونات السائلة ويُضبط الحجم النهائي قرب نهاية تحضير المعلق قبل تعبئته في العبوة النهائية.",
 
-        q_en: "Which of the following correctly lists the final sequence of steps (Steps 10 to 12) in preparing a suspension?",
-        q_ar: "أي مما يلي يرتب بشكل صحيح التسلسل الأخير للخطوات (من 10 إلى 12) في تحضير المعلق؟",
+        q_en: "Which of the following correctly lists the final sequence of steps in preparing a suspension?",
+        q_ar: "أي مما يلي يرتب بشكل صحيح التسلسل الأخير للخطوات في تحضير المعلق؟",
 
         opts_en: [
             "Add liquid ingredients and make up final volume -> stir gently and transfer to container -> label and dispense",
@@ -293,8 +293,8 @@ questions: [
         info_en: "In the pharmaceutical industry, three main particle size reduction processes are used depending on the required particle size.",
         info_ar: "في الصناعة الدوائية، تُستخدم ثلاث عمليات رئيسية لتقليل حجم الجسيمات تبعاً للحجم المطلوب.",
 
-        q_en: "Which of the following is NOT one of the three industrial particle size reduction processes listed for suspensions?",
-        q_ar: "أي مما يلي ليس من العمليات الصناعية الثلاث المذكورة لتقليل حجم الجسيمات في المعلقات؟",
+        q_en: "Which of the following is NOT one of the three industrial particle size reduction processes used for suspensions?",
+        q_ar: "أي مما يلي ليس من العمليات الصناعية الثلاث المستخدمة لتقليل حجم الجسيمات في المعلقات؟",
 
         opts_en: [
             "Micropulverization",
@@ -885,8 +885,8 @@ questions: [
         info_en: "Wetting agents are divided into two main classes: water-miscible solvents and surfactants.",
         info_ar: "تنقسم عوامل الترطيب إلى فئتين رئيسيتين: المذيبات الممتزجة بالماء والمواد الفعالة سطحياً (Surfactants).",
 
-        q_en: "Which solvents are cited in the lecture as wetting agents, and how do they act?",
-        q_ar: "ما المذيبات المذكورة في المحاضرة كعوامل ترطيب، وكيف تعمل؟",
+        q_en: "Which solvents are used as wetting agents, and how do they act?",
+        q_ar: "ما المذيبات المستخدمة كعوامل ترطيب، وكيف تعمل؟",
 
         opts_en: [
             "Mineral oil, castor oil, and silicone; they coat hydrophobic particles",
@@ -913,8 +913,8 @@ questions: [
         info_en: "Surfactants used as wetting agents have a specific concentration requirement and orientation at the solid-liquid interface.",
         info_ar: "تمتلك المواد الفعالة سطحياً المستخدمة كعوامل ترطيب متطلباً محدداً للتركيز وتوجهاً معيناً عند السطح البيني صلب-سائل.",
 
-        q_en: "How are surfactants used as wetting agents, and which examples are given?",
-        q_ar: "كيف تُستخدم المواد الفعالة سطحياً (Surfactants) كعوامل ترطيب، وما الأمثلة المذكورة عليها؟",
+        q_en: "How are surfactants used as wetting agents, and what are examples of them?",
+        q_ar: "كيف تُستخدم المواد الفعالة سطحياً (Surfactants) كعوامل ترطيب، وما أمثلتها؟",
 
         opts_en: [
             "Used above CMC to increase interfacial energy; examples: bentonite and acacia",
@@ -1111,8 +1111,8 @@ questions: [
         info_en: "Suspending agents are grouped into synthetic/semisynthetic water-soluble polymers and natural clays and gums.",
         info_ar: "تُصنَّف العوامل المعلِّقة إلى بوليمرات ذائبة في الماء وإلى أطيان (Clays) وصموغ (Gums) طبيعية.",
 
-        q_en: "Which examples belong to the 'Polymers' category of suspending agents?",
-        q_ar: "أي أمثلة تنتمي إلى فئة 'البوليمرات' (Polymers) من العوامل المعلِّقة؟",
+        q_en: "Which set of examples belongs to the 'Polymers' category of suspending agents?",
+        q_ar: "أي مجموعة من الأمثلة تنتمي إلى فئة 'البوليمرات' (Polymers) من العوامل المعلِّقة؟",
 
         opts_en: [
             "Bentonite, gum Arabic, and gum tragacanth",
@@ -1281,8 +1281,8 @@ questions: [
         info_en: "The table in Slide 24 lists specific examples of flocculating agents along with their approved routes of administration (T = topical, O = oral, P = parenteral).",
         info_ar: "يعرض الجدول في الشريحة 24 أمثلة محددة لعوامل التندف مع طرق إعطائها (T = موضعي، O = فموي، P = حقني).",
 
-        q_en: "Which group of flocculating agents includes methylcellulose, acacia, gelatin, tragacanth, and alginate, and for which routes are they listed?",
-        q_ar: "أي مجموعة من عوامل التندف تشمل ميثيل سليلوز والأكاسيا والجيلاتين والتراجاكانث والألجينات، ولأي طرق إعطاء تُستخدم حسب الجدول؟",
+        q_en: "Which group of flocculating agents includes methylcellulose, acacia, gelatin, tragacanth, and alginate, and for which routes are they used?",
+        q_ar: "أي مجموعة من عوامل التندف تشمل ميثيل سليلوز والأكاسيا والجيلاتين والتراجاكانث والألجينات، ولأي طرق إعطاء تُستخدم؟",
 
         opts_en: [
             "Electrolytes; topical, oral, and parenteral (TOP)",
@@ -1451,8 +1451,8 @@ questions: [
         info_en: "Preservatives protect pharmaceutical suspensions from microbial growth and must be selected carefully due to potential effects on physical stability.",
         info_ar: "تحمي المواد الحافظة المعلقات الصيدلانية من النمو الميكروبي ويجب اختيارها بعناية لتجنب تأثيرها المحتمل على الثبات الفيزيائي.",
 
-        q_en: "Which preservatives are mentioned for suspensions, and what is true about their concentration and physical effect?",
-        q_ar: "ما المواد الحافظة المذكورة للمعلقات، وما الصحيح بشأن تركيزها وتأثيرها الفيزيائي؟",
+        q_en: "Which preservatives are used in suspensions, and what is true about their concentration and physical effect?",
+        q_ar: "ما المواد الحافظة المستخدمة في المعلقات، وما الصحيح بشأن تركيزها وتأثيرها الفيزيائي؟",
 
         opts_en: [
             "Benzoate, parabens, and benzalkonium chloride; used in very low concentrations, and ionizable ones affect physical stability and flocculation",
@@ -1507,8 +1507,8 @@ questions: [
         info_en: "Multiple excipients share a common precaution regarding ionization and electrolyte sensitivity in suspensions.",
         info_ar: "تشترك عدة سواغات في تحذير مهم يتعلق بالتأين والحساسية للإلكتروليتات في المعلقات.",
 
-        q_en: "Which excipients mentioned in the lecture can affect physical stability and flocculation if they are ionic or ionizable?",
-        q_ar: "أي السواغات المذكورة في المحاضرة يمكن أن تؤثر على الثبات الفيزيائي والتندف إذا كانت أيونية أو قابلة للتأين؟",
+        q_en: "Which excipients can affect physical stability and flocculation if they are ionic or ionizable?",
+        q_ar: "أي السواغات يمكن أن تؤثر على الثبات الفيزيائي والتندف إذا كانت أيونية أو قابلة للتأين؟",
 
         opts_en: [
             "Flavors and colors only",
