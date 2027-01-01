@@ -1161,3 +1161,10 @@ body {
 
 /* Flex children of the scroll body must not be shrunk by the column layout */
 .quiz-scroll-body > * { flex-shrink: 0; }
+
+/* Terminology definitions wrap instead of clipping */
+.rev-info-box .rev-node-content,
+.rev-info-box .rev-node-title {
+    white-space: normal;
+    overflow: visible;
+}
