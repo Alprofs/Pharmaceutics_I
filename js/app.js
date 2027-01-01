@@ -620,11 +620,27 @@ function revealQuestionView(data) {
     if (data.userAnswerIndex !== null) showExplanationBox(data);
 }
 
+function renderQuestionStem(el, text) {
+    el.textContent = '';
+    const parts = String(text || '').split(/\*([^*]+)\*/g);
+    for (let i = 0; i < parts.length; i++) {
+        if (!parts[i]) continue;
+        if (i % 2 === 1) {
+            const cue = document.createElement('span');
+            cue.className = 'q-cue';
+            cue.textContent = parts[i];
+            el.appendChild(cue);
+        } else {
+            el.appendChild(document.createTextNode(parts[i].replace(/\*/g, '')));
+        }
+    }
+}
+
 function showQuestionOptions(qData) {
     const qTxt = document.getElementById('q-txt');
     const optBox = document.getElementById('opt-box');
 
-    qTxt.textContent = isTranslated ? qData.q_ar : qData.q_en;
+    renderQuestionStem(qTxt, isTranslated ? qData.q_ar : qData.q_en);
     qTxt.style.direction = isTranslated ? 'rtl' : 'ltr';
     qTxt.style.textAlign = isTranslated ? 'right' : 'left';
 
