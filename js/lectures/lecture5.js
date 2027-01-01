@@ -11,8 +11,8 @@ questions: [
         info_en: "Dispersion is the most important stage in preparing pharmaceutical suspensions and refers to mixing the powder with the vehicle or medium.",
         info_ar: "التشتيت (Dispersion) هو أهم مرحلة في تحضير المعلقات الصيدلانية، ويعني خلط المسحوق مع السواغ السائل أو الوسط (Vehicle/Medium).",
 
-        q_en: "What is the most important stage in the preparation of pharmaceutical suspensions?",
-        q_ar: "ما هي أهم مرحلة في تحضير المعلقات الصيدلانية؟",
+        q_en: "What is the *most important stage* in the preparation of pharmaceutical suspensions?",
+        q_ar: "ما هي *أهم مرحلة* في تحضير المعلقات الصيدلانية؟",
 
         opts_en: [
             "Dissolution of all solids",
@@ -39,8 +39,8 @@ questions: [
         info_en: "Preparing pharmaceutical suspensions is more challenging than preparing solutions on both small and large scales, and they require specific packaging.",
         info_ar: "يُعد تحضير المعلقات الصيدلانية أكثر صعوبة من تحضير المحاليل على النطاقين الصغير والكبير، كما يتطلب تعبئتها في عبوات محددة.",
 
-        q_en: "How should pharmaceutical suspensions be packaged?",
-        q_ar: "كيف يجب تعبئة المعلقات الصيدلانية؟",
+        q_en: "How should pharmaceutical suspensions be *packaged*?",
+        q_ar: "كيف يجب *تعبئة* المعلقات الصيدلانية؟",
 
         opts_en: [
             "In narrow-mouthed containers filled completely to the top",
@@ -67,8 +67,8 @@ questions: [
         info_en: "Compared to solutions, the preparation of pharmaceutical suspensions presents greater formulation difficulty regardless of batch size.",
         info_ar: "بالمقارنة مع المحاليل، يواجه تحضير المعلقات الصيدلانية صعوبة أكبر بغض النظر عن حجم التحضير.",
 
-        q_en: "Which statement accurately compares the preparation of suspensions to solutions?",
-        q_ar: "أي عبارة تقارن بدقة بين تحضير المعلقات وتحضير المحاليل؟",
+        q_en: "Which statement accurately *compares the preparation* of suspensions to solutions?",
+        q_ar: "أي عبارة *تقارن* بدقة بين تحضير المعلقات وتحضير المحاليل؟",
 
         opts_en: [
             "Suspensions are easier to prepare on a large scale than solutions",
@@ -95,8 +95,8 @@ questions: [
         info_en: "In the general method of preparing a suspension, soluble and insoluble solids are handled in different vessels before mixing.",
         info_ar: "في الطريقة العامة لتحضير المعلق، يتم التعامل مع المواد الصلبة الذائبة وغير الذائبة في أوعية مختلفة قبل الخلط.",
 
-        q_en: "According to the general method of preparation, where are soluble solids dissolved and where are insoluble solids mixed with the suspending agent?",
-        q_ar: "وفقاً للطريقة العامة للتحضير، أين تُذاب المواد الصلبة الذائبة وأين تُخلط المواد الصلبة غير الذائبة مع العامل المعلِّق؟",
+        q_en: "According to the general method of preparation, where are *soluble solids dissolved* and where are insoluble solids mixed with the suspending agent?",
+        q_ar: "وفقاً للطريقة العامة للتحضير، أين *تُذاب المواد الصلبة الذائبة* وأين تُخلط المواد الصلبة غير الذائبة مع العامل المعلِّق؟",
 
         opts_en: [
             "Soluble solids in a mortar; insoluble solids in a beaker",
@@ -123,8 +123,8 @@ questions: [
         info_en: "When dispersing insoluble solids and the suspending agent in a mortar, the vehicle is added gradually in specific stages.",
         info_ar: "عند تشتيت المواد الصلبة غير الذائبة والعامل المعلِّق في الهاون، يُضاف السواغ السائل تدريجياً على مراحل محددة.",
 
-        q_en: "What is the immediate purpose of adding a small quantity of vehicle to the insoluble solids and suspending agent in the mortar?",
-        q_ar: "ما هو الغرض المباشر من إضافة كمية صغيرة من السواغ إلى المواد غير الذائبة والعامل المعلِّق في الهاون؟",
+        q_en: "What is the immediate purpose of adding a *small quantity of vehicle* to the insoluble solids and suspending agent in the mortar?",
+        q_ar: "ما هو الغرض المباشر من إضافة *كمية صغيرة من السواغ* إلى المواد غير الذائبة والعامل المعلِّق في الهاون؟",
 
         opts_en: [
             "To dissolve the insoluble solids completely",
@@ -151,8 +151,8 @@ questions: [
         info_en: "In the general method of suspension preparation, transferring to the graduated measure is followed by specific volume-adjustment steps.",
         info_ar: "في الطريقة العامة لتحضير المعلق، يتبع النقل إلى أداة القياس (المخبار) خطوات محددة لضبط الحجم.",
 
-        q_en: "In the general method of preparation, which step is performed immediately AFTER transferring the pourable mixture to the measure?",
-        q_ar: "في الطريقة العامة للتحضير، ما هي الخطوة التي تُجرى مباشرة بعد نقل الخليط القابل للصب إلى أداة القياس (measure)؟",
+        q_en: "In the general method of preparation, which step is performed *immediately AFTER* transferring the pourable mixture to the measure?",
+        q_ar: "في الطريقة العامة للتحضير، ما هي الخطوة التي تُجرى *مباشرة بعد* نقل الخليط القابل للصب إلى أداة القياس (measure)؟",
 
         opts_en: [
             "Stirring gently and transferring to the final container",
@@ -179,8 +179,8 @@ questions: [
         info_en: "Liquid ingredients and final volume adjustment occur near the end of suspension compounding, prior to final bottling.",
         info_ar: "تُضاف المكونات السائلة ويُضبط الحجم النهائي قرب نهاية تحضير المعلق قبل تعبئته في العبوة النهائية.",
 
-        q_en: "Which of the following correctly lists the final sequence of steps in preparing a suspension?",
-        q_ar: "أي مما يلي يرتب بشكل صحيح التسلسل الأخير للخطوات في تحضير المعلق؟",
+        q_en: "Which of the following correctly lists the *final sequence of steps* in preparing a suspension?",
+        q_ar: "أي مما يلي يرتب بشكل صحيح *التسلسل الأخير* للخطوات في تحضير المعلق؟",
 
         opts_en: [
             "Add liquid ingredients and make up final volume -> stir gently and transfer to container -> label and dispense",
@@ -209,8 +209,8 @@ questions: [
         info_en: "Pharmaceutical suspension preparation depends on factors related to the particles (dispersed phase) and factors related to the medium (continuous phase).",
         info_ar: "يعتمد تحضير المعلقات الصيدلانية على عوامل تتعلق بالجسيمات (الطور المشتت) وعوامل تتعلق بالوسط (الطور المستمر).",
 
-        q_en: "Which two factors are associated with the dispersed phase (particles) in suspension preparation?",
-        q_ar: "ما العاملان المرتبطان بالطور المشتت (الجسيمات) في تحضير المعلقات؟",
+        q_en: "Which two factors are associated with the *dispersed phase (particles)* in suspension preparation?",
+        q_ar: "ما العاملان المرتبطان ب*الطور المشتت* (الجسيمات) في تحضير المعلقات؟",
 
         opts_en: [
             "Medium viscosity and medium density",
@@ -237,8 +237,8 @@ questions: [
         info_en: "Particle size is the most important consideration for pharmaceutical suspensions and falls within a specific micrometer range.",
         info_ar: "يُعد حجم الجسيمات الاعتبار الأهم في المعلقات الصيدلانية، ويقع عادةً ضمن نطاق محدد بالميكرومتر.",
 
-        q_en: "What is the usual particle size range in pharmaceutical suspensions?",
-        q_ar: "ما هو النطاق المعتاد لحجم الجسيمات في المعلقات الصيدلانية؟",
+        q_en: "What is the *usual particle size range* in pharmaceutical suspensions?",
+        q_ar: "ما هو *النطاق المعتاد لحجم الجسيمات* في المعلقات الصيدلانية؟",
 
         opts_en: [
             "0.1 to 1 µm",
@@ -265,8 +265,8 @@ questions: [
         info_en: "Particle size reduction can be attempted in a community pharmacy or using industrial techniques depending on the degree of size reduction needed.",
         info_ar: "يمكن محاولة تقليل حجم الجسيمات في الصيدلية أو باستخدام تقنيات صناعية متقدمة تبعاً لدرجة التصغير المطلوبة.",
 
-        q_en: "What is the limitation of using a mortar and pestle in the pharmacy for particle size reduction?",
-        q_ar: "ما هو القيد المرتبط باستخدام الهاون والمدقة في الصيدلية لتقليل حجم الجسيمات؟",
+        q_en: "What is the limitation of using a *mortar and pestle* in the pharmacy for particle size reduction?",
+        q_ar: "ما هو القيد المرتبط باستخدام *الهاون والمدقة* في الصيدلية لتقليل حجم الجسيمات؟",
 
         opts_en: [
             "It produces extremely small particles unsuitable for oral use",
@@ -293,8 +293,8 @@ questions: [
         info_en: "In the pharmaceutical industry, three main particle size reduction processes are used depending on the required particle size.",
         info_ar: "في الصناعة الدوائية، تُستخدم ثلاث عمليات رئيسية لتقليل حجم الجسيمات تبعاً للحجم المطلوب.",
 
-        q_en: "Which of the following is NOT one of the three industrial particle size reduction processes used for suspensions?",
-        q_ar: "أي مما يلي ليس من العمليات الصناعية الثلاث المستخدمة لتقليل حجم الجسيمات في المعلقات؟",
+        q_en: "Which of the following is *NOT* one of the three industrial particle size reduction processes used for suspensions?",
+        q_ar: "أي مما يلي *ليس من* العمليات الصناعية الثلاث المستخدمة لتقليل حجم الجسيمات في المعلقات؟",
 
         opts_en: [
             "Micropulverization",
@@ -321,8 +321,8 @@ questions: [
         info_en: "Micropulverization reduces powder particle size mechanically using high-speed impact mills.",
         info_ar: "يقلل الطحن الدقيق (Micropulverization) حجم جسيمات المسحوق ميكانيكياً باستخدام مطاحن التصادم عالية السرعة.",
 
-        q_en: "Which equipment is used in micropulverization to reduce powder particle size?",
-        q_ar: "ما نوع المعدات المستخدمة في عملية الطحن الدقيق (Micropulverization) لتقليل حجم جسيمات المسحوق؟",
+        q_en: "Which equipment is used in *micropulverization* to reduce powder particle size?",
+        q_ar: "ما نوع المعدات المستخدمة في عملية *الطحن الدقيق* (Micropulverization) لتقليل حجم جسيمات المسحوق؟",
 
         opts_en: [
             "High-speed impact mills",
@@ -349,8 +349,8 @@ questions: [
         info_en: "Fluid-energy grinding is known by alternative names and uses compressed air to fragment particles.",
         info_ar: "يُعرف الطحن بطاقة الموائع بأسماء بديلة ويستخدم الهواء المضغوط لتفتيت الجسيمات.",
 
-        q_en: "Which terms are synonymous with fluid-energy grinding?",
-        q_ar: "أي المصطلحات التالية مرادفة لعملية الطحن بطاقة الموائع (Fluid-energy grinding)؟",
+        q_en: "Which terms are *synonymous with fluid-energy grinding*?",
+        q_ar: "أي المصطلحات التالية *مرادفة* لعملية الطحن بطاقة الموائع (Fluid-energy grinding)؟",
 
         opts_en: [
             "Impact milling and atomization",
@@ -377,8 +377,8 @@ questions: [
         info_en: "In fluid-energy grinding, particles are fragmented without mechanical impact blades by colliding with each other inside a confined space.",
         info_ar: "في الطحن بطاقة الموائع، تتفتت الجسيمات دون شفرات تصادم ميكانيكية عبر تصادمها ببعضها داخل حيز محصور.",
 
-        q_en: "How does fluid-energy grinding reduce particle size?",
-        q_ar: "كيف تقلل عملية الطحن بطاقة الموائع حجم الجسيمات؟",
+        q_en: "How does *fluid-energy grinding* reduce particle size?",
+        q_ar: "كيف تقلل عملية *الطحن بطاقة الموائع* حجم الجسيمات؟",
 
         opts_en: [
             "A drug solution is sprayed into warm dry air inside a cone-shaped apparatus",
@@ -405,8 +405,8 @@ questions: [
         info_en: "Spray drying begins with a liquid feed rather than a dry powder feed and utilizes an atomizer and drying chamber.",
         info_ar: "يبدأ التجفيف بالرذاذ بسائل تغذية (محلول دواء) بدلاً من مسحوق جاف، ويستخدم مرذاذاً وحجرة تجفيف.",
 
-        q_en: "Which description accurately represents the spray drying process?",
-        q_ar: "أي وصف يمثل بدقة عملية التجفيف بالرذاذ (Spray drying)؟",
+        q_en: "Which description accurately represents the *spray drying* process?",
+        q_ar: "أي وصف يمثل بدقة عملية *التجفيف بالرذاذ* (Spray drying)؟",
 
         opts_en: [
             "Dry powder is fed into a high-speed impact mill to yield 10–50 µm particles",
@@ -433,8 +433,8 @@ questions: [
         info_en: "Each industrial size reduction method produces a characteristic particle size range suitable for particular routes of administration.",
         info_ar: "تنتج كل طريقة صناعية لتقليل الحجم نطاقاً مميزاً من أحجام الجسيمات يناسب طرق إعطاء محددة.",
 
-        q_en: "What particle size range is produced by micropulverization, and for which products is it used?",
-        q_ar: "ما هو نطاق حجم الجسيمات الناتج عن الطحن الدقيق (Micropulverization)، ولأي مستحضرات يُستخدم؟",
+        q_en: "What *particle size range is produced* by micropulverization, and for which products is it used?",
+        q_ar: "ما هو *نطاق حجم الجسيمات الناتج* عن الطحن الدقيق (Micropulverization)، ولأي مستحضرات يُستخدم؟",
 
         opts_en: [
             "< 10 µm; for parenteral and ophthalmic products",
@@ -461,8 +461,8 @@ questions: [
         info_en: "Parenteral and ophthalmic suspensions require smaller particles than oral and topical suspensions.",
         info_ar: "تتطلب المعلقات الحقنية والعينية جسيمات أصغر حجماً مقارنة بالمعلقات الفموية والموضعية.",
 
-        q_en: "Which size reduction method produces particles < 10 µm and is used for parenteral and ophthalmic products?",
-        q_ar: "أي طريقة لتقليل الحجم تنتج جسيمات أصغر من 10 ميكرومتر وتُستخدم للمستحضرات الحقنية والعينية؟",
+        q_en: "Which size reduction method produces particles *< 10 µm* and is used for parenteral and ophthalmic products?",
+        q_ar: "أي طريقة لتقليل الحجم تنتج جسيمات أصغر من *10 ميكرومتر* وتُستخدم للمستحضرات الحقنية والعينية؟",
 
         opts_en: [
             "Micropulverization",
@@ -489,8 +489,8 @@ questions: [
         info_en: "Comparing the three size reduction processes highlights differences in mechanism, feed state, particle size output, and cost/convenience.",
         info_ar: "تُظهر المقارنة بين عمليات تقليل الحجم الثلاث اختلافات في الآلية، وحالة المادة الداخلة، وحجم الجسيمات الناتج، والتكلفة والملاءمة.",
 
-        q_en: "Which statement accurately differentiates spray drying from micropulverization and fluid-energy grinding?",
-        q_ar: "أي عبارة تميز بدقة بين التجفيف بالرذاذ وكل من الطحن الدقيق والطحن بطاقة الموائع؟",
+        q_en: "Which statement accurately *differentiates spray drying* from micropulverization and fluid-energy grinding?",
+        q_ar: "أي عبارة *تميز بدقة* بين التجفيف بالرذاذ وكل من الطحن الدقيق والطحن بطاقة الموائع؟",
 
         opts_en: [
             "Spray drying starts with a drug solution rather than solid powder and can produce extremely small particles",
@@ -517,8 +517,8 @@ questions: [
         info_en: "A pharmaceutical manufacturer wants a rapid, convenient, and inexpensive process to prepare an oral suspension powder.",
         info_ar: "ترغب شركة أدوية في عملية سريعة وملائمة وغير مكلفة لتحضير مسحوق لمعلق فموي.",
 
-        q_en: "Which process best fits a rapid, convenient, and inexpensive method for an oral suspension requiring 10–50 µm particles?",
-        q_ar: "أي عملية تناسب بأفضل شكل متطلبات السرعة والملاءمة وانخفاض التكلفة لمعلق فموي يتطلب جسيمات بحجم 10–50 ميكرومتر؟",
+        q_en: "Which process best fits a rapid, convenient, and inexpensive method for an oral suspension requiring *10–50 µm* particles?",
+        q_ar: "أي عملية تناسب بأفضل شكل متطلبات السرعة والملاءمة وانخفاض التكلفة لمعلق فموي يتطلب جسيمات بحجم *10–50* ميكرومتر؟",
 
         opts_en: [
             "Fluid-energy grinding",
@@ -547,8 +547,8 @@ questions: [
         info_en: "Wetting is a critical step before particle separation and uniform dispersion in a liquid vehicle.",
         info_ar: "الترطيب (Wetting) خطوة أساسية تسبق انفصال الجسيمات وتشتتها المنتظم في الوسط السائل.",
 
-        q_en: "How is 'wetting' defined in the context of pharmaceutical suspensions?",
-        q_ar: "كيف يُعرَّف 'الترطيب' (Wetting) في سياق المعلقات الصيدلانية؟",
+        q_en: "How is *'wetting'* defined in the context of pharmaceutical suspensions?",
+        q_ar: "كيف يُعرَّف *'الترطيب'* (Wetting) في سياق المعلقات الصيدلانية؟",
 
         opts_en: [
             "The dissolution of hydrophobic powder particles in an aqueous vehicle",
@@ -575,8 +575,8 @@ questions: [
         info_en: "Hydrophobic powders are not readily wetted by water, leading to characteristic dispersion problems.",
         info_ar: "لا تترطب المساحيق الكارهة للماء بسهولة بالماء، مما يؤدي إلى مشكلات مميزة أثناء التشتيت.",
 
-        q_en: "What happens when a powder has poor wettability in an aqueous vehicle?",
-        q_ar: "ماذا يحدث عندما يمتلك المسحوق قابلية ترطيب ضعيفة في الوسط المائي؟",
+        q_en: "What happens when a powder has *poor wettability* in an aqueous vehicle?",
+        q_ar: "ماذا يحدث عندما يمتلك المسحوق *قابلية ترطيب ضعيفة* في الوسط المائي؟",
 
         opts_en: [
             "It settles immediately into a loose, easily redispersed flocculated layer",
@@ -603,8 +603,8 @@ questions: [
         info_en: "Two main causes of poor wettability are air entrapment and low surface free energy of the solid.",
         info_ar: "السببان الرئيسيان لضعف قابلية الترطيب هما انحباس الهواء وانخفاض الطاقة الحرة السطحية للمادة الصلبة.",
 
-        q_en: "How does air entrapment cause poor wettability of fine powders?",
-        q_ar: "كيف يسبب انحباس الهواء ضعف قابلية الترطيب للمساحيق الدقيقة؟",
+        q_en: "How does *air entrapment* cause poor wettability of fine powders?",
+        q_ar: "كيف يسبب *انحباس الهواء* ضعف قابلية الترطيب للمساحيق الدقيقة؟",
 
         opts_en: [
             "Air increases the density of the water above the particle density",
@@ -631,8 +631,8 @@ questions: [
         info_en: "Surface free energy (SFE) and surface tension are distinct interfacial properties belonging to solids and liquids, respectively.",
         info_ar: "الطاقة الحرة السطحية (SFE) والتوتر السطحي خاصيتان بينيتان متميزتان تتعلقان بالمواد الصلبة والسائلة على التوالي.",
 
-        q_en: "What does 'surface free energy' (γ_sg) represent?",
-        q_ar: "ماذا تمثل 'الطاقة الحرة السطحية' (Surface free energy, γ_sg)؟",
+        q_en: "What does *'surface free energy'* (γ_sg) represent?",
+        q_ar: "ماذا تمثل *'الطاقة الحرة السطحية'* (Surface free energy, γ_sg)؟",
 
         opts_en: [
             "A property of the liquid indicating its tendency to resist spreading by pulling molecules together",
@@ -659,8 +659,8 @@ questions: [
         info_en: "Surface tension (γ_lg) governs how a liquid behaves on its own surface.",
         info_ar: "يحكم التوتر السطحي (γ_lg) سلوك السائل على سطحه.",
 
-        q_en: "What does 'surface tension' (γ_lg) indicate?",
-        q_ar: "إلى ماذا يشير 'التوتر السطحي' (Surface tension, γ_lg)؟",
+        q_en: "What does *'surface tension'* (γ_lg) indicate?",
+        q_ar: "إلى ماذا يشير *'التوتر السطحي'* (Surface tension, γ_lg)؟",
 
         opts_en: [
             "A property of the solid surface indicating its tendency to maximize surface area",
@@ -687,8 +687,8 @@ questions: [
         info_en: "Every system tries to reach the lowest possible free energy, leading to opposite surface-area tendencies for solids during wetting versus liquids alone.",
         info_ar: "يحاول أي نظام الوصول إلى أقل طاقة حرة ممكنة، مما يؤدي إلى اتجاهين متعاكسين في مساحة السطح للمواد الصلبة عند الترطيب مقارنة بالسوائل وحدها.",
 
-        q_en: "To reach the lowest free energy possible, how do solids and liquids behave regarding their surface area?",
-        q_ar: "للوصول إلى أقل طاقة حرة ممكنة، كيف يتصرف كل من الصلب والسائل تجاه مساحة سطحه؟",
+        q_en: "To reach the *lowest free energy* possible, how do solids and liquids behave regarding their surface area?",
+        q_ar: "للوصول إلى *أقل طاقة حرة* ممكنة، كيف يتصرف كل من الصلب والسائل تجاه مساحة سطحه؟",
 
         opts_en: [
             "Both solids and liquids maximize their surface area",
@@ -715,8 +715,8 @@ questions: [
         info_en: "Solids are classified as hydrophilic or hydrophobic based on their surface free energy (SFE) and affinity for water.",
         info_ar: "تُصنَّف المواد الصلبة إلى محبة للماء أو كارهة للماء بناءً على طاقتها الحرة السطحية (SFE) وميلها للماء.",
 
-        q_en: "Which pairing correctly matches surface type, surface free energy (SFE), and water interaction?",
-        q_ar: "أي اقتران يطابق بدقة نوع السطح والطاقة الحرة السطحية (SFE) والتفاعل مع الماء؟",
+        q_en: "Which pairing correctly matches *surface type, surface free energy (SFE)*, and water interaction?",
+        q_ar: "أي اقتران يطابق بدقة *نوع السطح* والطاقة الحرة السطحية (SFE) والتفاعل مع الماء؟",
 
         opts_en: [
             "Hydrophilic = low SFE = loves water",
@@ -743,8 +743,8 @@ questions: [
         info_en: "During immersion, one interface replaces another, driven by the thermodynamic tendency to minimize interfacial energy.",
         info_ar: "أثناء الغمر (Immersion)، يحل سطح بيني محل آخر مدفوعاً بميل النظام إلى تقليل الطاقة البينية.",
 
-        q_en: "Which interfacial change occurs during immersion, and when does good wetting take place?",
-        q_ar: "ما التغير البيني الذي يحدث أثناء الغمر (Immersion)، ومتى يحدث الترطيب الجيد؟",
+        q_en: "Which interfacial change occurs *during immersion*, and when does good wetting take place?",
+        q_ar: "ما التغير البيني الذي يحدث أثناء *الغمر* (Immersion)، ومتى يحدث الترطيب الجيد؟",
 
         opts_en: [
             "Liquid–solid interface is replaced by gas–solid interface; good wetting occurs when solid–air energy is lower",
@@ -771,8 +771,8 @@ questions: [
         info_en: "The contact angle (θ) quantifies the degree of wetting of a solid surface by a liquid droplet.",
         info_ar: "تُعبِّر زاوية التماس (θ) عن درجة ترطيب السطح الصلب بواسطة قطرة السائل.",
 
-        q_en: "How is the contact angle (θ) defined?",
-        q_ar: "كيف تُعرَّف زاوية التماس (Contact angle, θ)؟",
+        q_en: "How is the *contact angle* (θ) defined?",
+        q_ar: "كيف تُعرَّف *زاوية التماس* (Contact angle, θ)؟",
 
         opts_en: [
             "The angle between two colliding particles in a jet mill",
@@ -799,8 +799,8 @@ questions: [
         info_en: "Specific contact angle values correspond to hydrophobic, hydrophilic, and completely wetted surfaces.",
         info_ar: "تتوافق قيم محددة لزاوية التماس مع الأسطح الكارهة للماء، والمحبة للماء، وتامة الترطيب.",
 
-        q_en: "What does a high contact angle (e.g., θ > 90°) indicate about the droplet and solid surface?",
-        q_ar: "على ماذا تدل زاوية التماس الكبيرة (مثلاً θ > 90°) بالنسبة للقطرة والسطح الصلب؟",
+        q_en: "What does a high contact angle (e.g., *θ > 90°*) indicate about the droplet and solid surface?",
+        q_ar: "على ماذا تدل زاوية التماس الكبيرة (مثلاً *θ > 90°*) بالنسبة للقطرة والسطح الصلب؟",
 
         opts_en: [
             "The droplet spreads completely; highly hydrophilic surface with high SFE",
@@ -827,8 +827,8 @@ questions: [
         info_en: "Comparing contact angles of > 90°, < 15°, and 0° allows rapid assessment of surface wettability.",
         info_ar: "تتيح مقارنة زوايا التماس (> 90°، و< 15°، و0°) التقييم السريع لقابلية ترطيب السطح.",
 
-        q_en: "Which contact angle corresponds to 'good wetting' where the droplet spreads on a hydrophilic surface, and which corresponds to 'complete wetting'?",
-        q_ar: "أي زاوية تماس تقابل 'الترطيب الجيد' حيث تنتشر القطرة على سطح محب للماء، وأيها تقابل 'الترطيب الكامل'؟",
+        q_en: "Which contact angle corresponds to *'good wetting'* where the droplet spreads on a hydrophilic surface, and which corresponds to 'complete wetting'?",
+        q_ar: "أي زاوية تماس تقابل *'الترطيب الجيد'* حيث تنتشر القطرة على سطح محب للماء، وأيها تقابل 'الترطيب الكامل'؟",
 
         opts_en: [
             "Good wetting: > 90°; Complete wetting: 15°",
@@ -857,8 +857,8 @@ questions: [
         info_en: "Wetting agents are pharmaceutical ingredients added to overcome poor wettability and improve powder dispersibility.",
         info_ar: "عوامل الترطيب (Wetting agents) مكونات صيدلانية تُضاف للتغلب على ضعف الترطيب وتحسين تشتت المسحوق.",
 
-        q_en: "How do wetting agents improve powder wettability and dispersibility?",
-        q_ar: "كيف تحسن عوامل الترطيب (Wetting agents) من قابلية الترطيب والتشتت للمسحوق؟",
+        q_en: "How do *wetting agents* improve powder wettability and dispersibility?",
+        q_ar: "كيف تحسن *عوامل الترطيب* (Wetting agents) من قابلية الترطيب والتشتت للمسحوق؟",
 
         opts_en: [
             "By increasing the liquid's surface tension and increasing the contact angle",
@@ -885,8 +885,8 @@ questions: [
         info_en: "Wetting agents are divided into two main classes: water-miscible solvents and surfactants.",
         info_ar: "تنقسم عوامل الترطيب إلى فئتين رئيسيتين: المذيبات الممتزجة بالماء والمواد الفعالة سطحياً (Surfactants).",
 
-        q_en: "Which solvents are used as wetting agents, and how do they act?",
-        q_ar: "ما المذيبات المستخدمة كعوامل ترطيب، وكيف تعمل؟",
+        q_en: "Which solvents are used as *wetting agents*, and how do they act?",
+        q_ar: "ما *المذيبات* المستخدمة كعوامل ترطيب، وكيف تعمل؟",
 
         opts_en: [
             "Mineral oil, castor oil, and silicone; they coat hydrophobic particles",
@@ -913,8 +913,8 @@ questions: [
         info_en: "Surfactants used as wetting agents have a specific concentration requirement and orientation at the solid-liquid interface.",
         info_ar: "تمتلك المواد الفعالة سطحياً المستخدمة كعوامل ترطيب متطلباً محدداً للتركيز وتوجهاً معيناً عند السطح البيني صلب-سائل.",
 
-        q_en: "How are surfactants used as wetting agents, and what are examples of them?",
-        q_ar: "كيف تُستخدم المواد الفعالة سطحياً (Surfactants) كعوامل ترطيب، وما أمثلتها؟",
+        q_en: "How are *surfactants* used as wetting agents, and what are examples of them?",
+        q_ar: "كيف تُستخدم *المواد الفعالة سطحياً* (Surfactants) كعوامل ترطيب، وما أمثلتها؟",
 
         opts_en: [
             "Used above CMC to increase interfacial energy; examples: bentonite and acacia",
@@ -941,8 +941,8 @@ questions: [
         info_en: "At the solid–liquid interface, a surfactant wetting agent aligns its hydrophilic and hydrophobic parts in a specific orientation.",
         info_ar: "عند السطح البيني صلب–سائل، يصطف جزيء المادة الفعالة سطحياً (عامل الترطيب) بتوجيه أجزائه المحبة والكارهة للماء بطريقة محددة.",
 
-        q_en: "In the diagram of a surfactant wetting agent at a solid–liquid interface, how are its parts oriented?",
-        q_ar: "في الرسم التوضيحي لعامل الترطيب (المادة الفعالة سطحياً) عند السطح البيني صلب–سائل، كيف تتوجه أجزاؤه؟",
+        q_en: "In the diagram of a surfactant wetting agent at a solid–liquid interface, how are its parts *oriented*?",
+        q_ar: "في الرسم التوضيحي لعامل الترطيب (المادة الفعالة سطحياً) عند السطح البيني صلب–سائل، كيف *تتوجه* أجزاؤه؟",
 
         opts_en: [
             "Hydrophilic part points into the solid; hydrophobic part points into the liquid",
@@ -969,8 +969,8 @@ questions: [
         info_en: "This tests the overall effect of wetting agents on interfacial energetics and contact angle.",
         info_ar: "يختبر التأثير الكلي لعوامل الترطيب على الطاقة البينية/السطحية وزاوية التماس.",
 
-        q_en: "What is the overall effect of adding a wetting agent to a poorly wettable solid–water system?",
-        q_ar: "ما هو التأثير الإجمالي لإضافة عامل ترطيب إلى نظام صلب–ماء ضعيف الترطيب؟",
+        q_en: "What is the *overall effect* of adding a wetting agent to a poorly wettable solid–water system?",
+        q_ar: "ما هو *التأثير الإجمالي* لإضافة عامل ترطيب إلى نظام صلب–ماء ضعيف الترطيب؟",
 
         opts_en: [
             "Increases liquid surface tension, increases interfacial energy, and increases contact angle",
@@ -999,8 +999,8 @@ questions: [
         info_en: "Medium viscosity and density directly influence the sedimentation velocity (v) of suspended particles according to the sedimentation equation.",
         info_ar: "تؤثر لزوجة الوسط وكثافته مباشرة في سرعة ترسيب الجسيمات المعلقة (v) وفقاً لمعادلة الترسيب.",
 
-        q_en: "Which equation correctly expresses particle sedimentation velocity (v) in a suspension?",
-        q_ar: "أي معادلة تعبر بشكل صحيح عن سرعة ترسيب الجسيمات (v) في المعلق؟",
+        q_en: "Which equation correctly expresses particle *sedimentation velocity* (v) in a suspension?",
+        q_ar: "أي معادلة تعبر بشكل صحيح عن *سرعة ترسيب* الجسيمات (v) في المعلق؟",
 
         opts_en: [
             "v = 18η / [g d² (ρ₁ − ρ₂)]",
@@ -1027,8 +1027,8 @@ questions: [
         info_en: "Each symbol in the sedimentation velocity equation represents a specific physical parameter of the particles or medium.",
         info_ar: "يمثل كل رمز في معادلة سرعة الترسيب متغيراً فيزيائياً محدداً يتعلق بالجسيمات أو الوسط.",
 
-        q_en: "In the sedimentation velocity equation v = g d² (ρ₁ − ρ₂) / (18η), what do ρ₁, ρ₂, d, and η represent?",
-        q_ar: "في معادلة سرعة الترسيب v = g d² (ρ₁ − ρ₂) / (18η)، ماذا يمثل كل من ρ₁ وρ₂ وd وη؟",
+        q_en: "In the sedimentation velocity equation v = g d² (ρ₁ − ρ₂) / (18η), what do *ρ₁, ρ₂, d, and η* represent?",
+        q_ar: "في معادلة سرعة الترسيب v = g d² (ρ₁ − ρ₂) / (18η)، ماذا يمثل كل من *ρ₁ وρ₂* وd وη؟",
 
         opts_en: [
             "ρ₁ = medium density, ρ₂ = particle density, d = medium viscosity, η = particle diameter",
@@ -1055,8 +1055,8 @@ questions: [
         info_en: "Pure water has a very low viscosity at room temperature, necessitating the addition of viscosity modifiers.",
         info_ar: "يمتلك الماء النقي لزوجة منخفضة جداً عند درجة حرارة الغرفة، مما يستدعي إضافة معدِّلات اللزوجة.",
 
-        q_en: "What is the viscosity of water at 20°C, and what are additives that modify medium viscosity called?",
-        q_ar: "ما هي لزوجة الماء عند درجة حرارة 20°م، وماذا تُسمى المواد المضافة لتعديل لزوجة الوسط؟",
+        q_en: "What is the *viscosity of water at 20°C*, and what are additives that modify medium viscosity called?",
+        q_ar: "ما هي *لزوجة الماء* عند درجة حرارة 20°م، وماذا تُسمى المواد المضافة لتعديل لزوجة الوسط؟",
 
         opts_en: [
             "10 mPa·s; wetting agents",
@@ -1083,8 +1083,8 @@ questions: [
         info_en: "According to the sedimentation equation, particle diameter (d), density difference (ρ₁ − ρ₂), and medium viscosity (η) all affect sedimentation rate.",
         info_ar: "وفقاً لمعادلة الترسيب، يؤثر كل من قطر الجسيمات (d) وفرق الكثافة (ρ₁ − ρ₂) ولزوجة الوسط (η) في معدل الترسيب.",
 
-        q_en: "Which set of changes will DECREASE the sedimentation velocity (v) of suspended particles?",
-        q_ar: "أي مجموعة من التغييرات ستؤدي إلى تقليل سرعة ترسيب الجسيمات المعلقة (v)؟",
+        q_en: "Which set of changes will *DECREASE* the sedimentation velocity (v) of suspended particles?",
+        q_ar: "أي مجموعة من التغييرات ستؤدي إلى *تقليل* سرعة ترسيب الجسيمات المعلقة (v)؟",
 
         opts_en: [
             "Increasing particle diameter (d), increasing density difference (ρ₁ − ρ₂), and decreasing viscosity (η)",
@@ -1111,8 +1111,8 @@ questions: [
         info_en: "Suspending agents are grouped into synthetic/semisynthetic water-soluble polymers and natural clays and gums.",
         info_ar: "تُصنَّف العوامل المعلِّقة إلى بوليمرات ذائبة في الماء وإلى أطيان (Clays) وصموغ (Gums) طبيعية.",
 
-        q_en: "Which set of examples belongs to the 'Polymers' category of suspending agents?",
-        q_ar: "أي مجموعة من الأمثلة تنتمي إلى فئة 'البوليمرات' (Polymers) من العوامل المعلِّقة؟",
+        q_en: "Which set of examples belongs to the *'Polymers'* category of suspending agents?",
+        q_ar: "أي مجموعة من الأمثلة تنتمي إلى فئة *'البوليمرات'* (Polymers) من العوامل المعلِّقة؟",
 
         opts_en: [
             "Bentonite, gum Arabic, and gum tragacanth",
@@ -1139,8 +1139,8 @@ questions: [
         info_en: "Natural suspending agents include clays and gums, which differ in chemical nature and water solubility.",
         info_ar: "تشمل العوامل المعلِّقة الطبيعية الأطيان (Clays) والصموغ (Gums)، وتختلف في طبيعتها الكيميائية وذوبانيتها في الماء.",
 
-        q_en: "How do clays differ from gums as suspending agents?",
-        q_ar: "كيف تختلف الأطيان (Clays) عن الصموغ (Gums) كعوامل معلِّقة؟",
+        q_en: "How do *clays differ from gums* as suspending agents?",
+        q_ar: "كيف تختلف *الأطيان* (Clays) عن الصموغ (Gums) كعوامل معلِّقة؟",
 
         opts_en: [
             "Clays are water-soluble polysaccharides (e.g., gum Arabic), while gums are inorganic water-insoluble materials (e.g., bentonite)",
@@ -1167,8 +1167,8 @@ questions: [
         info_en: "Water density can be modified using specific excipients to narrow the density gap between particles and the continuous phase.",
         info_ar: "يمكن تعديل كثافة الماء باستخدام سواغات معينة لتضييق فرق الكثافة بين الجسيمات والطور المستمر.",
 
-        q_en: "Which excipients can enhance water density, and what property should they preferably possess?",
-        q_ar: "ما السواغات التي يمكنها زيادة كثافة الماء، وما الخاصية التي يُفضَّل أن تمتلكها؟",
+        q_en: "Which excipients can *enhance water density*, and what property should they preferably possess?",
+        q_ar: "ما السواغات التي يمكنها *زيادة كثافة الماء*، وما الخاصية التي يُفضَّل أن تمتلكها؟",
 
         opts_en: [
             "Sugars (such as dextrose) or polymers; they should preferably be non-ionic so they do not affect particle flocculation",
@@ -1195,8 +1195,8 @@ questions: [
         info_en: "Using an ionic excipient merely to adjust medium density creates an unintended formulation consequence.",
         info_ar: "يؤدي استخدام سواغ أيوني لمجرد تعديل كثافة الوسط إلى أثر جانبي غير مقصود في التركيبة.",
 
-        q_en: "Why should density-enhancing excipients preferably be non-ionic rather than ionic?",
-        q_ar: "لماذا يُفضَّل أن تكون السواغات المعززة للكثافة غير أيونية بدلاً من أن تكون أيونية؟",
+        q_en: "Why should density-enhancing excipients preferably be *non-ionic rather than ionic*?",
+        q_ar: "لماذا يُفضَّل أن تكون السواغات المعززة للكثافة *غير أيونية* بدلاً من أن تكون أيونية؟",
 
         opts_en: [
             "Ionic excipients decrease the viscosity of water below 1 mPa·s",
@@ -1225,8 +1225,8 @@ questions: [
         info_en: "Controlled flocculation aims to produce loose aggregates that prevent caking and allow easy redispersion.",
         info_ar: "يهدف التحكم في التندف (Flocculation control) إلى تكوين تجمعات مفككة تمنع التكتل الصلب (caking) وتسمح بإعادة التشتيت بسهولة.",
 
-        q_en: "What is the primary characteristic of suspended particles in a properly flocculated suspension?",
-        q_ar: "ما هي السمة الأساسية للجسيمات المعلقة في المعلق المتندف (flocculated) بشكل صحيح؟",
+        q_en: "What is the primary characteristic of suspended particles in a *properly flocculated* suspension?",
+        q_ar: "ما هي السمة الأساسية للجسيمات المعلقة في المعلق *المتندف* (flocculated) بشكل صحيح؟",
 
         opts_en: [
             "They remain completely separate and form a dense, irreversible cake",
@@ -1253,8 +1253,8 @@ questions: [
         info_en: "Flocculating agents are classified into three main groups.",
         info_ar: "تُصنَّف عوامل التندف إلى ثلاث مجموعات رئيسية.",
 
-        q_en: "What are the three main types of flocculating agents?",
-        q_ar: "ما هي الأنواع الثلاثة الرئيسية لعوامل التندف (Flocculating agents)؟",
+        q_en: "What are the *three main types* of flocculating agents?",
+        q_ar: "ما هي *الأنواع الثلاثة* الرئيسية لعوامل التندف (Flocculating agents)؟",
 
         opts_en: [
             "Solvents, clays, and buffers",
@@ -1281,8 +1281,8 @@ questions: [
         info_en: "Flocculating agents are listed with their approved routes of administration (T = topical, O = oral, P = parenteral).",
         info_ar: "تُذكر عوامل التندف مع طرق إعطائها (T = موضعي، O = فموي، P = حقني).",
 
-        q_en: "Which group of flocculating agents includes methylcellulose, acacia, gelatin, tragacanth, and alginate, and for which routes are they used?",
-        q_ar: "أي مجموعة من عوامل التندف تشمل ميثيل سليلوز والأكاسيا والجيلاتين والتراجاكانث والألجينات، ولأي طرق إعطاء تُستخدم؟",
+        q_en: "Which group of flocculating agents includes *methylcellulose, acacia, gelatin*, tragacanth, and alginate, and for which routes are they used?",
+        q_ar: "أي مجموعة من عوامل التندف تشمل *ميثيل سليلوز* والأكاسيا والجيلاتين والتراجاكانث والألجينات، ولأي طرق إعطاء تُستخدم؟",
 
         opts_en: [
             "Electrolytes; topical, oral, and parenteral (TOP)",
@@ -1309,8 +1309,8 @@ questions: [
         info_en: "Electrolytes and surfactants in the flocculating agents table differ in their examples and routes of administration.",
         info_ar: "تختلف الإلكتروليتات والمواد الفعالة سطحياً في جدول عوامل التندف من حيث الأمثلة وطرق الإعطاء.",
 
-        q_en: "According to the flocculating agents table, which statement is TRUE?",
-        q_ar: "وفقاً لجدول عوامل التندف، أي عبارة مما يلي صحيحة؟",
+        q_en: "According to the flocculating agents *table*, which statement is TRUE?",
+        q_ar: "وفقاً ل*جدول* عوامل التندف، أي عبارة مما يلي صحيحة؟",
 
         opts_en: [
             "Lecithin is an electrolyte used only orally (O)",
@@ -1337,8 +1337,8 @@ questions: [
         info_en: "The three types of flocculating agents stabilize loose flocs through distinct mechanisms.",
         info_ar: "تعمل الأنواع الثلاثة من عوامل التندف على تكوين الندفات المفككة عبر آليات مختلفة.",
 
-        q_en: "How do polymers act as flocculating agents?",
-        q_ar: "كيف تعمل البوليمرات كعوامل تندف (Flocculating agents)؟",
+        q_en: "How do *polymers act* as flocculating agents?",
+        q_ar: "كيف تعمل *البوليمرات* كعوامل تندف (Flocculating agents)؟",
 
         opts_en: [
             "They neutralize particle charges completely to form a dense cake",
@@ -1365,8 +1365,8 @@ questions: [
         info_en: "Electrolytes (ions) induce flocculation through electrostatic adsorption rather than polymer chain bridging.",
         info_ar: "تُحدث الإلكتروليتات (الأيونات) التندف عبر الامتزاز الكهروستاتيكي وليس عبر الجسور البوليمرية.",
 
-        q_en: "What is the mechanism by which low concentrations of ionic compounds (electrolytes) induce flocculation?",
-        q_ar: "ما الآلية التي تُحدث بها التراكيز المنخفضة من المركبات الأيونية (الإلكتروليتات) التندف؟",
+        q_en: "What is the mechanism by which *low concentrations of ionic compounds* (electrolytes) induce flocculation?",
+        q_ar: "ما الآلية التي تُحدث بها *التراكيز المنخفضة* من المركبات الأيونية (الإلكتروليتات) التندف؟",
 
         opts_en: [
             "They adsorb onto particle surfaces of the same charge to increase electrostatic repulsion",
@@ -1393,8 +1393,8 @@ questions: [
         info_en: "Certain surfactants can act as flocculating agents in addition to their role as wetting agents.",
         info_ar: "يمكن لبعض المواد الفعالة سطحياً أن تعمل كعوامل تندف بالإضافة إلى دورها كعوامل ترطيب.",
 
-        q_en: "How do surfactants (such as long-chain nonionic surfactants) function as flocculating agents?",
-        q_ar: "كيف تعمل المواد الفعالة سطحياً (مثل ذات السلاسل الجزيئية الطويلة غير الأيونية) كعوامل تندف؟",
+        q_en: "How do surfactants (such as *long-chain nonionic* surfactants) function as flocculating agents?",
+        q_ar: "كيف تعمل المواد الفعالة سطحياً (مثل ذات *السلاسل الجزيئية الطويلة* غير الأيونية) كعوامل تندف؟",
 
         opts_en: [
             "They act as a 'bridge' between particles, reduce surface free energy, and hold particles in flocs",
@@ -1423,8 +1423,8 @@ questions: [
         info_en: "In addition to wetting, flocculating, and suspending agents, suspensions contain organoleptic agents, preservatives, and salts/buffers.",
         info_ar: "بالإضافة إلى عوامل الترطيب والتندف والتعليق، تحتوي المعلقات على محسنات الطعم واللون، ومواد حافظة، وأملاح ومحاليل منظمة.",
 
-        q_en: "How does the poor taste of a drug in a suspension compare to that in a solution, and how do flavoring/coloring agents and sweeteners affect physical properties?",
-        q_ar: "كيف يُقارَن الطعم غير المستساغ للدواء في المعلق مقارنة بالمحلول، وكيف تؤثر المنكهات والملونات والمحليات على الخواص الفيزيائية؟",
+        q_en: "How does the *poor taste* of a drug in a suspension compare to that in a solution, and how do flavoring/coloring agents and sweeteners affect physical properties?",
+        q_ar: "كيف يُقارَن *الطعم غير المستساغ* للدواء في المعلق مقارنة بالمحلول، وكيف تؤثر المنكهات والملونات والمحليات على الخواص الفيزيائية؟",
 
         opts_en: [
             "Poor taste is more pronounced in suspensions; all flavors and colors strongly alter flocculation",
@@ -1451,8 +1451,8 @@ questions: [
         info_en: "Preservatives protect pharmaceutical suspensions from microbial growth and must be selected carefully due to potential effects on physical stability.",
         info_ar: "تحمي المواد الحافظة المعلقات الصيدلانية من النمو الميكروبي ويجب اختيارها بعناية لتجنب تأثيرها المحتمل على الثبات الفيزيائي.",
 
-        q_en: "Which preservatives are used in suspensions, and what is true about their concentration and physical effect?",
-        q_ar: "ما المواد الحافظة المستخدمة في المعلقات، وما الصحيح بشأن تركيزها وتأثيرها الفيزيائي؟",
+        q_en: "Which *preservatives* are used in suspensions, and what is true about their concentration and physical effect?",
+        q_ar: "ما *المواد الحافظة* المستخدمة في المعلقات، وما الصحيح بشأن تركيزها وتأثيرها الفيزيائي؟",
 
         opts_en: [
             "Benzoate, parabens, and benzalkonium chloride; used in very low concentrations, and ionizable ones affect physical stability and flocculation",
@@ -1479,8 +1479,8 @@ questions: [
         info_en: "Salts and buffers are added when pH control is essential for a suspension.",
         info_ar: "تُضاف الأملاح والمحاليل المنظمة (Salts and buffers) عندما يكون ضبط درجة الحموضة (pH) ضرورياً للمعلق.",
 
-        q_en: "For what two reasons are salts and buffers used to maintain a certain pH in a suspension, and what risk do they carry?",
-        q_ar: "لأي سببين تُستخدم الأملاح والمحاليل المنظمة للحفاظ على pH معين في المعلق، وما التأثير الذي قد تسببه؟",
+        q_en: "For what two reasons are *salts and buffers* used to maintain a certain pH in a suspension, and what risk do they carry?",
+        q_ar: "لأي سببين تُستخدم *الأملاح والمحاليل المنظمة* للحفاظ على pH معين في المعلق، وما التأثير الذي قد تسببه؟",
 
         opts_en: [
             "To increase drug solubility and taste; they have no effect on stability or flocculation",
@@ -1507,8 +1507,8 @@ questions: [
         info_en: "Multiple excipients share a common precaution regarding ionization and electrolyte sensitivity in suspensions.",
         info_ar: "تشترك عدة سواغات في تحذير مهم يتعلق بالتأين والحساسية للإلكتروليتات في المعلقات.",
 
-        q_en: "Which excipients can affect physical stability and flocculation if they are ionic or ionizable?",
-        q_ar: "أي السواغات يمكن أن تؤثر على الثبات الفيزيائي والتندف إذا كانت أيونية أو قابلة للتأين؟",
+        q_en: "Which excipients can affect physical stability and flocculation if they are *ionic or ionizable*?",
+        q_ar: "أي السواغات يمكن أن تؤثر على الثبات الفيزيائي والتندف إذا كانت أيونية أو *قابلة للتأين*؟",
 
         opts_en: [
             "Flavors and colors only",
@@ -1537,8 +1537,8 @@ questions: [
         info_en: "Four main parameters are evaluated to assess pharmaceutical suspensions.",
         info_ar: "يتم تقييم أربعة معايير رئيسية لفحص المعلقات الصيدلانية.",
 
-        q_en: "Which four parameters are evaluated in pharmaceutical suspensions?",
-        q_ar: "ما هي المعايير الأربعة التي يتم تقييمها في المعلقات الصيدلانية؟",
+        q_en: "Which *four parameters* are evaluated in pharmaceutical suspensions?",
+        q_ar: "ما هي *المعايير الأربعة* التي يتم تقييمها في المعلقات الصيدلانية؟",
 
         opts_en: [
             "Sedimentation, viscosity, particle size, and stability",
@@ -1565,8 +1565,8 @@ questions: [
         info_en: "Bulk sedimentation is evaluated experimentally in a graduated cylinder using the sedimentation volume ratio (F).",
         info_ar: "يُقيَّم الترسيب الكلي تجريبياً في مخبار مدرج باستخدام نسبة حجم الترسيب (F).",
 
-        q_en: "In bulk sedimentation evaluation, what does F = V_f / V_o represent?",
-        q_ar: "في تقييم الترسيب الكلي، ماذا تمثل المعادلة F = V_f / V_o؟",
+        q_en: "In bulk sedimentation evaluation, what does *F = V_f / V_o* represent?",
+        q_ar: "في تقييم الترسيب الكلي، ماذا تمثل المعادلة *F = V_f / V_o*؟",
 
         opts_en: [
             "F = flocculation rate; V_f = final viscosity; V_o = initial viscosity",
@@ -1593,8 +1593,8 @@ questions: [
         info_en: "Applying the sedimentation volume ratio formula F = V_f / V_o allows calculation of F from graduated cylinder measurements.",
         info_ar: "يتيح تطبيق معادلة نسبة حجم الترسيب F = V_f / V_o حساب قيمة F من قياسات المخبار المدرج.",
 
-        q_en: "A 100 mL suspension is placed in a graduated cylinder. After settling, the sediment occupies 60 mL. What is the sedimentation volume ratio (F), and what system does this indicate?",
-        q_ar: "وُضع 100 مل من معلق في مخبار مدرج، وبعد الترسيب شغل الراسب حجماً قدره 60 مل. ما قيمة نسبة حجم الترسيب (F)، وإلى أي نظام تشير؟",
+        q_en: "A 100 mL suspension is placed in a graduated cylinder. After settling, the sediment occupies *60 mL*. What is the sedimentation volume ratio (F), and what system does this indicate?",
+        q_ar: "وُضع 100 مل من معلق في مخبار مدرج، وبعد الترسيب شغل الراسب حجماً قدره *60 مل*. ما قيمة نسبة حجم الترسيب (F)، وإلى أي نظام تشير؟",
 
         opts_en: [
             "F = 0.6; indicates a flocculated system",
@@ -1621,8 +1621,8 @@ questions: [
         info_en: "Applying F = V_f / V_o to a low-volume sediment distinguishes a deflocculated suspension.",
         info_ar: "يميز تطبيق المعادلة F = V_f / V_o على راسب قليل الحجم المعلق غير المتندف.",
 
-        q_en: "If 50 mL of a suspension settles to a final sediment volume of 5 mL, what is F, and what does it represent?",
-        q_ar: "إذا ترسب 50 مل من معلق إلى حجم راسب نهائي قدره 5 مل، فما قيمة F، وماذا تمثل؟",
+        q_en: "If 50 mL of a suspension settles to a final sediment volume of *5 mL*, what is F, and what does it represent?",
+        q_ar: "إذا ترسب 50 مل من معلق إلى حجم راسب نهائي قدره *5 مل*، فما قيمة F، وماذا تمثل؟",
 
         opts_en: [
             "F = 0.1; typical of a deflocculated system with dense sediment",
@@ -1649,8 +1649,8 @@ questions: [
         info_en: "Deflocculated and flocculated systems show opposite behaviors in sedimentation rate, sediment structure, supernatant clarity, and F value.",
         info_ar: "يُظهر النظامان غير المتندف والمتندف سلوكاً متعاكساً في سرعة الترسيب، وبنية الراسب، وصفاء السائل الطافي، وقيمة F.",
 
-        q_en: "Which set of properties describes a DEFLOCCULATED system?",
-        q_ar: "أي مجموعة من الخصائص تصف النظام غير المتندف (Deflocculated system)؟",
+        q_en: "Which set of properties describes a *DEFLOCCULATED* system?",
+        q_ar: "أي مجموعة من الخصائص تصف النظام *غير المتندف* (Deflocculated system)؟",
 
         opts_en: [
             "Fast sedimentation (minutes to hours), loose porous sediment, fast supernatant clarity, F up to 0.6",
@@ -1677,8 +1677,8 @@ questions: [
         info_en: "Flocculated systems settle quickly and clarify rapidly while maintaining a high, easily redispersed sediment volume.",
         info_ar: "تترسب الأنظمة المتندفة وتصفو بسرعة مع الحفاظ على حجم راسب مرتفع وسهل إعادة التشتيت.",
 
-        q_en: "Which statement is TRUE regarding a FLOCCULATED system compared to a deflocculated system?",
-        q_ar: "أي عبارة صحيحة عن النظام المتندف (Flocculated) مقارنة بالنظام غير المتندف؟",
+        q_en: "Which statement is TRUE regarding a *FLOCCULATED system* compared to a deflocculated system?",
+        q_ar: "أي عبارة صحيحة عن *النظام المتندف (Flocculated)* مقارنة بالنظام غير المتندف؟",
 
         opts_en: [
             "Flocculates take days and weeks to settle and yield a smaller final sediment volume",
@@ -1705,8 +1705,8 @@ questions: [
         info_en: "A desirable sedimentation profile requires balancing two factors: sedimentation speed and reversibility.",
         info_ar: "يتطلب ملف الترسيب المرغوب موازنة عاملين: سرعة الترسيب وقابلية الانعكاس (إعادة التشتيت).",
 
-        q_en: "In designing a desirable sedimentation profile, which property corresponds to 'deflocculated' and which corresponds to 'flocculated'?",
-        q_ar: "عند تصميم ملف الترسيب المرغوب، أي خاصية ترتبط بـ 'غير المتندف' وأيها ترتبط بـ 'المتندف'؟",
+        q_en: "In designing a *desirable sedimentation profile*, which property corresponds to 'deflocculated' and which corresponds to 'flocculated'?",
+        q_ar: "عند تصميم *ملف الترسيب* المرغوب، أي خاصية ترتبط بـ 'غير المتندف' وأيها ترتبط بـ 'المتندف'؟",
 
         opts_en: [
             "Speed (slow sedimentation rate) -> deflocculated; Reversibility (reproducible dosing) -> flocculated",
@@ -1733,8 +1733,8 @@ questions: [
         info_en: "Formulators optimize either a deflocculated or a flocculated system by carefully adjusting medium viscosity and density.",
         info_ar: "يعمل مصممو التركيبات على تحسين النظام غير المتندف أو المتندف عبر ضبط لزوجة الوسط وكثافته بعناية.",
 
-        q_en: "What limitation occurs if viscosity is made too high in a deflocculated system, and what viscosity requirement applies to a flocculated system?",
-        q_ar: "ما المشكلة التي تحدث إذا أصبحت اللزوجة عالية جداً في نظام غير متندف، وما متطلب اللزوجة في النظام المتندف؟",
+        q_en: "What limitation occurs if viscosity is made *too high* in a deflocculated system, and what viscosity requirement applies to a flocculated system?",
+        q_ar: "ما المشكلة التي تحدث إذا أصبحت اللزوجة *عالية جداً* في نظام غير متندف، وما متطلب اللزوجة في النظام المتندف؟",
 
         opts_en: [
             "Too viscous deflocculated system -> difficult to pour; flocculated system -> must have low enough viscosity to be easily shaken before use",
@@ -1761,8 +1761,8 @@ questions: [
         info_en: "Clinical and formulation conditions dictate whether a suspension should be formulated as deflocculated or flocculated.",
         info_ar: "تحدد الظروف السريرية وخصائص الدواء والتركيبة ما إذا كان ينبغي صياغة المعلق كنظام غير متندف أو متندف.",
 
-        q_en: "When should a suspension be formulated as a DEFLOCCULATED system?",
-        q_ar: "متى يجب صياغة المعلق كنظام غير متندف (Deflocculated)؟",
+        q_en: "*When should* a suspension be formulated as a DEFLOCCULATED system?",
+        q_ar: "*متى يجب* صياغة المعلق كنظام غير متندف (Deflocculated)؟",
 
         opts_en: [
             "When reproducible dosing is essential for multi-dose chronic pediatric therapies",
@@ -1789,8 +1789,8 @@ questions: [
         info_en: "Multi-dose suspensions that sit between uses require reliable dose uniformity upon shaking.",
         info_ar: "تتطلب المعلقات متعددة الجرعات التي تبقى ساكنة بين الاستخدامات انتظاماً موثوقاً للجرعة عند الرج.",
 
-        q_en: "Which clinical scenario calls for a FLOCCULATED suspension formulation?",
-        q_ar: "أي حالة تستدعي صياغة المعلق كنظام متندف (Flocculated)؟",
+        q_en: "Which *clinical scenario* calls for a FLOCCULATED suspension formulation?",
+        q_ar: "أي *حالة تستدعي* صياغة المعلق كنظام متندف (Flocculated)؟",
 
         opts_en: [
             "A single-dose suspension used immediately after shaking",
@@ -1819,8 +1819,8 @@ questions: [
         info_en: "Disperse systems exhibit rheological properties distinct from pure liquids due to the presence and association of suspended particles.",
         info_ar: "تُظهر الأنظمة المشتتة خواصاً انسيابية (ريولوجية) تختلف عن السوائل النقية بسبب وجود الجسيمات المعلقة وترابطها.",
 
-        q_en: "What type of flow behavior is usually desired in pharmaceutical suspension vehicles, and how does it behave upon shaking?",
-        q_ar: "ما نوع سلوك الانسياب المرغوب عادةً في سواغات المعلقات الصيدلانية، وكيف يتصرف عند الرج؟",
+        q_en: "What type of *flow behavior* is usually desired in pharmaceutical suspension vehicles, and how does it behave upon shaking?",
+        q_ar: "ما نوع *سلوك الانسياب* المرغوب عادةً في سواغات المعلقات الصيدلانية، وكيف يتصرف عند الرج؟",
 
         opts_en: [
             "Shear-thickening flow; viscosity increases upon shaking",
@@ -1847,8 +1847,8 @@ questions: [
         info_en: "Pseudoplastic flow provides two complementary functional advantages during storage/pouring and during shaking.",
         info_ar: "يوفر الانسياب شبه اللدن ميزتين وظيفيتين متكاملتين أثناء التخزين والصب وأثناء الرج.",
 
-        q_en: "What are the two advantages of pseudoplastic flow in pharmaceutical suspensions?",
-        q_ar: "ما هما الميزتان للانسياب شبه اللدن (Pseudoplastic flow) في المعلقات الصيدلانية؟",
+        q_en: "What are the two advantages of *pseudoplastic flow* in pharmaceutical suspensions?",
+        q_ar: "ما هما الميزتان للانسياب *شبه اللدن* (Pseudoplastic flow) في المعلقات الصيدلانية؟",
 
         opts_en: [
             "1- Prevents redispersion when shaken; 2- Promotes rapid settling before pouring",
@@ -1875,8 +1875,8 @@ questions: [
         info_en: "The viscosity vs. shear rate graph contrasts shear-thinning and shear-thickening curves.",
         info_ar: "يقارن الرسم البياني للزوجة مقابل معدل القص بين منحنى الترقق بالقص ومنحنى التثخن بالقص.",
 
-        q_en: "According to the viscosity versus shear rate plot, how do shear-thinning and shear-thickening behaviors differ as shear rate increases?",
-        q_ar: "وفقاً للرسم البياني للزوجة مقابل معدل القص، كيف يختلف سلوك الترقق بالقص (shear-thinning) عن التثخن بالقص (shear-thickening) مع زيادة معدل القص؟",
+        q_en: "According to the viscosity versus shear rate plot, how do *shear-thinning and shear-thickening* behaviors differ as shear rate increases?",
+        q_ar: "وفقاً للرسم البياني للزوجة مقابل معدل القص، كيف يختلف سلوك *الترقق بالقص* (shear-thinning) عن التثخن بالقص (shear-thickening) مع زيادة معدل القص؟",
 
         opts_en: [
             "In shear-thinning, viscosity decreases as shear rate increases; in shear-thickening, viscosity increases as shear rate increases",
@@ -1903,8 +1903,8 @@ questions: [
         info_en: "A specific instrument is named for measuring suspension viscosity.",
         info_ar: "تُستخدم أداة محددة لقياس لزوجة المعلقات.",
 
-        q_en: "Which instrument is used to evaluate the viscosity of a pharmaceutical suspension?",
-        q_ar: "ما الجهاز المستخدم لتقييم لزوجة المعلق الصيدلاني؟",
+        q_en: "Which *instrument* is used to evaluate the viscosity of a pharmaceutical suspension?",
+        q_ar: "ما *الجهاز* المستخدم لتقييم لزوجة المعلق الصيدلاني؟",
 
         opts_en: [
             "Jet mill",
@@ -1931,8 +1931,8 @@ questions: [
         info_en: "Stability evaluation of pharmaceutical suspensions examines chemical stability, physical stability, and the effect of temperature.",
         info_ar: "يشمل تقييم ثبات المعلقات الصيدلانية كلاً من الثبات الكيميائي، والثبات الفيزيائي، وتأثير درجة الحرارة.",
 
-        q_en: "Which parameters are evaluated under PHYSICAL stability versus CHEMICAL stability of a suspension?",
-        q_ar: "ما المعايير التي تُقيَّم ضمن الثبات الفيزيائي مقابل الثبات الكيميائي للمعلق؟",
+        q_en: "Which parameters are evaluated under *PHYSICAL stability versus CHEMICAL stability* of a suspension?",
+        q_ar: "ما المعايير التي تُقيَّم ضمن الثبات *الفيزيائي مقابل* الثبات الكيميائي للمعلق؟",
 
         opts_en: [
             "Physical stability: drug degradation over time; Chemical stability: particle size on storage and sedimentation",
@@ -1959,8 +1959,8 @@ questions: [
         info_en: "Temperature is evaluated across both stability domains to establish safe handling conditions.",
         info_ar: "يُقيَّم تأثير درجة الحرارة على كل من الثبات الكيميائي والفيزيائي لتحديد ظروف الحفظ والنقل الآمنة.",
 
-        q_en: "Why is the effect of temperature evaluated on both chemical and physical stability of a suspension?",
-        q_ar: "لماذا يُقيَّم تأثير درجة الحرارة على كل من الثبات الكيميائي والفيزيائي للمعلق؟",
+        q_en: "Why is the *effect of temperature* evaluated on both chemical and physical stability of a suspension?",
+        q_ar: "لماذا يُقيَّم *تأثير درجة الحرارة* على كل من الثبات الكيميائي والفيزيائي للمعلق؟",
 
         opts_en: [
             "To determine the storage and transport temperature limitations",
