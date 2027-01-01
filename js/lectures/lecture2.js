@@ -170,8 +170,8 @@ export const lecture2 = {
             opts_en: ["85% w/v", "65% w/w", "50% w/w", "10% w/v"],
             opts_ar: ["85% وزن/حجم", "65% وزن/وزن (w/w)", "50% وزن/وزن", "10% وزن/حجم"],
             correct: 1,
-            note_en: "At 65% w/w, the osmotic pressure is high enough to prevent microbial growth.",
-            note_ar: "عند تركيز 65% وزن/وزن، يكون الضغط الأسموزي عالياً بما يكفي لسحب الماء من الميكروبات وقتلها."
+            note_en: "At 65% w/w, the osmotic pressure is high enough to prevent microbial growth. 65% w/w is the same concentration as 85% w/v, so the two questions agree.",
+            note_ar: "عند تركيز 65% وزن/وزن، يكون الضغط الأسموزي عالياً بما يكفي لسحب الماء من الميكروبات وقتلها. و65% وزن/وزن هي نفس التركيز 85% وزن/حجم، فلا تعارض بين السؤالين."
         },
         {
             id: "q15",

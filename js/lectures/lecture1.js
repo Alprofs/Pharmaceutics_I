@@ -433,15 +433,15 @@ export const lecture1 = {
         },
         {
             id: "q36",
-            info_en: "A syrup becomes self-preserved against microbial growth when the sucrose concentration reaches 85% w/w or higher due to negligible free water.",
-            info_ar: "يكون الشراب محفوظاً ذاتياً ضد نمو الميكروبات بمجرد أن يصل تركيز السكروز إلى 85% وزن/وزن أو أكثر لعدم توفر ماء حر كافٍ.",
+            info_en: "A syrup becomes self-preserved against microbial growth when the sucrose concentration reaches 85% w/v or higher due to negligible free water.",
+            info_ar: "يكون الشراب محفوظاً ذاتياً ضد نمو الميكروبات بمجرد أن يصل تركيز السكروز إلى 85% وزن/حجم أو أكثر لعدم توفر ماء حر كافٍ.",
             q_en: "A syrup is *self-preserved* once the sucrose concentration is:",
             q_ar: "يكون الشراب *محفوظاً ذاتياً* بمجرد أن يصل تركيز السكروز إلى:",
-            opts_en: ["50% w/w or higher.", "60% w/w or higher.", "65% w/w or higher.", "85% w/w or higher."],
-            opts_ar: ["50% وزن/وزن أو أعلى.", "60% وزن/وزن أو أعلى.", "65% وزن/وزن أو أعلى.", "85% وزن/وزن أو أعلى."],
+            opts_en: ["50% w/w or higher.", "60% w/w or higher.", "65% w/w or higher.", "85% w/v or higher."],
+            opts_ar: ["50% وزن/وزن أو أعلى.", "60% وزن/وزن أو أعلى.", "65% وزن/وزن أو أعلى.", "85% وزن/حجم أو أعلى."],
             correct: 3,
-            note_en: "At 85% w/w (like Simple Syrup USP), there is not enough free water for microbial growth.",
-            note_ar: "عند تركيز 85%، لا يتبقى ماء حر كافٍ لنمو الميكروبات، فيعمل كمادة حافظة ذاتية."
+            note_en: "At 85% w/v (like Simple Syrup USP), there is not enough free water for microbial growth.",
+            note_ar: "عند تركيز 85% وزن/حجم، لا يتبقى ماء حر كافٍ لنمو الميكروبات، فيعمل كمادة حافظة ذاتية."
         },
         {
             id: "q37",
