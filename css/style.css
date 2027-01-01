@@ -1160,6 +1160,12 @@ button:focus-visible {
     word-break: break-word;
 }
 
+/* Memorisation cue: the key phrase in the question stem that points to the answer */
+.question-text .q-cue {
+    color: #7C3AED;
+    font-weight: 900;
+}
+
 /* Duolingo Tactile 3D Option Tiles */
 .options-grid {
     display: none;
