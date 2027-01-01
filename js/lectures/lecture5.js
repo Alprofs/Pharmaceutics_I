@@ -86,8 +86,8 @@ questions: [
 
         correct: 2,
 
-        note_en: "The lecture states that preparing pharmaceutical suspensions is more challenging than preparing solutions on either a small or large scale.",
-        note_ar: "تنص المحاضرة على أن تحضير المعلقات الصيدلانية أكثر تحدياً وصعوبة من تحضير المحاليل سواء على النطاق الصغير أو الكبير."
+        note_en: "Preparing pharmaceutical suspensions is more challenging than preparing solutions on either a small or large scale.",
+        note_ar: "تحضير المعلقات الصيدلانية أكثر تحدياً وصعوبة من تحضير المحاليل سواء على النطاق الصغير أو الكبير."
     },
     {
         id: "q4",
@@ -966,8 +966,8 @@ questions: [
     {
         id: "q35",
 
-        info_en: "Review question from Slide 39 tests the overall effect of wetting agents on interfacial energetics and contact angle.",
-        info_ar: "يختبر سؤال المراجعة في الشريحة 39 التأثير الكلي لعوامل الترطيب على الطاقة البينية/السطحية وزاوية التماس.",
+        info_en: "This tests the overall effect of wetting agents on interfacial energetics and contact angle.",
+        info_ar: "يختبر التأثير الكلي لعوامل الترطيب على الطاقة البينية/السطحية وزاوية التماس.",
 
         q_en: "What is the overall effect of adding a wetting agent to a poorly wettable solid–water system?",
         q_ar: "ما هو التأثير الإجمالي لإضافة عامل ترطيب إلى نظام صلب–ماء ضعيف الترطيب؟",
@@ -996,8 +996,8 @@ questions: [
     {
         id: "q36",
 
-        info_en: "Medium viscosity and density directly influence the sedimentation velocity (v) of suspended particles according to the sedimentation equation presented in the lecture.",
-        info_ar: "تؤثر لزوجة الوسط وكثافته مباشرة في سرعة ترسيب الجسيمات المعلقة (v) وفقاً لمعادلة الترسيب الواردة في المحاضرة.",
+        info_en: "Medium viscosity and density directly influence the sedimentation velocity (v) of suspended particles according to the sedimentation equation.",
+        info_ar: "تؤثر لزوجة الوسط وكثافته مباشرة في سرعة ترسيب الجسيمات المعلقة (v) وفقاً لمعادلة الترسيب.",
 
         q_en: "Which equation correctly expresses particle sedimentation velocity (v) in a suspension?",
         q_ar: "أي معادلة تعبر بشكل صحيح عن سرعة ترسيب الجسيمات (v) في المعلق؟",
@@ -1018,8 +1018,8 @@ questions: [
 
         correct: 1,
 
-        note_en: "The lecture presents the sedimentation velocity equation as v = g d² (ρ₁ − ρ₂) / (18η).",
-        note_ar: "تقدم المحاضرة معادلة سرعة الترسيب بالشكل: v = g d² (ρ₁ − ρ₂) / (18η)."
+        note_en: "The sedimentation velocity equation is v = g d² (ρ₁ − ρ₂) / (18η).",
+        note_ar: "معادلة سرعة الترسيب: v = g d² (ρ₁ − ρ₂) / (18η)."
     },
     {
         id: "q37",
@@ -1046,7 +1046,7 @@ questions: [
 
         correct: 1,
 
-        note_en: "As labeled in Slides 20 and 22: v = sedimentation velocity, d = particle diameter, ρ₁ = particle density, ρ₂ = medium density, and η = medium viscosity.",
+        note_en: "Symbols: v = sedimentation velocity, d = particle diameter, ρ₁ = particle density, ρ₂ = medium density, and η = medium viscosity.",
         note_ar: "كما هو موضح في الشريحتين 20 و22: v = سرعة الترسيب، d = قطر الجسيمات، ρ₁ = كثافة الجسيمات، ρ₂ = كثافة الوسط، وη = لزوجة الوسط."
     },
     {
@@ -1250,8 +1250,8 @@ questions: [
     {
         id: "q45",
 
-        info_en: "Slide 39 asks for the types of flocculating agents, which are classified into three main groups.",
-        info_ar: "يسأل سؤال المراجعة في الشريحة 39 عن أنواع عوامل التندف، وهي تُصنَّف إلى ثلاث مجموعات رئيسية.",
+        info_en: "Flocculating agents are classified into three main groups.",
+        info_ar: "تُصنَّف عوامل التندف إلى ثلاث مجموعات رئيسية.",
 
         q_en: "What are the three main types of flocculating agents?",
         q_ar: "ما هي الأنواع الثلاثة الرئيسية لعوامل التندف (Flocculating agents)؟",
@@ -1278,8 +1278,8 @@ questions: [
     {
         id: "q46",
 
-        info_en: "The table in Slide 24 lists specific examples of flocculating agents along with their approved routes of administration (T = topical, O = oral, P = parenteral).",
-        info_ar: "يعرض الجدول في الشريحة 24 أمثلة محددة لعوامل التندف مع طرق إعطائها (T = موضعي، O = فموي، P = حقني).",
+        info_en: "Flocculating agents are listed with their approved routes of administration (T = topical, O = oral, P = parenteral).",
+        info_ar: "تُذكر عوامل التندف مع طرق إعطائها (T = موضعي، O = فموي، P = حقني).",
 
         q_en: "Which group of flocculating agents includes methylcellulose, acacia, gelatin, tragacanth, and alginate, and for which routes are they used?",
         q_ar: "أي مجموعة من عوامل التندف تشمل ميثيل سليلوز والأكاسيا والجيلاتين والتراجاكانث والألجينات، ولأي طرق إعطاء تُستخدم؟",
@@ -1300,8 +1300,8 @@ questions: [
 
         correct: 1,
 
-        note_en: "In the Slide 24 table, methylcellulose, acacia, gelatin, tragacanth, and alginate are classified under film-forming polymers and are marked TO (topical and oral).",
-        note_ar: "في جدول الشريحة 24، تندرج مواد methylcellulose وacacia وgelatin وtragacanth وalginate تحت البوليمرات المكونة للأغشية وتُستخدم موضعياً وفموياً (TO)."
+        note_en: "Methylcellulose, acacia, gelatin, tragacanth, and alginate are film-forming polymers marked TO (topical and oral).",
+        note_ar: "مواد methylcellulose وacacia وgelatin وtragacanth وalginate من البوليمرات المكونة للأغشية وتُستخدم موضعياً وفموياً (TO)."
     },
     {
         id: "q47",
@@ -1526,8 +1526,8 @@ questions: [
 
         correct: 1,
 
-        note_en: "Throughout Slides 22 and 27–29, the lecture notes that ionic density enhancers, ionizable sugars (existing as salts), ionizable preservatives, and salts/buffers can affect flocculation and physical stability.",
-        note_ar: "في الشرائح 22 و27–29، تشير المحاضرة إلى أن معززات الكثافة الأيونية، والسكريات القابلة للتأين، والمواد الحافظة القابلة للتأين، والأملاح والمحاليل المنظمة جميعها قد تؤثر على التندف والثبات الفيزيائي."
+        note_en: "Ionic density enhancers, ionizable sugars (existing as salts), ionizable preservatives, and salts/buffers can affect flocculation and physical stability.",
+        note_ar: "معززات الكثافة الأيونية، والسكريات القابلة للتأين، والمواد الحافظة القابلة للتأين، والأملاح والمحاليل المنظمة جميعها قد تؤثر على التندف والثبات الفيزيائي."
     },
 
     // ==================== Section 8: Evaluation of Suspensions: Sedimentation & Flocculated vs. Deflocculated Systems ====================
@@ -1556,8 +1556,8 @@ questions: [
 
         correct: 0,
 
-        note_en: "Slide 30 lists the four evaluation parameters of pharmaceutical suspensions: Sedimentation, Viscosity, Particle size, and Stability.",
-        note_ar: "تُدرج الشريحة 30 معايير تقييم المعلقات الصيدلانية الأربعة: الترسيب، اللزوجة، حجم الجسيمات، والثبات."
+        note_en: "The four evaluation parameters of pharmaceutical suspensions: sedimentation, viscosity, particle size, and stability.",
+        note_ar: "معايير تقييم المعلقات الصيدلانية الأربعة: الترسيب، اللزوجة، حجم الجسيمات، والثبات."
     },
     {
         id: "q56",
@@ -1612,8 +1612,8 @@ questions: [
 
         correct: 0,
 
-        note_en: "F = V_f / V_o = 60 / 100 = 0.6. According to Slide 32, a high sediment volume (F up to 0.6) is characteristic of a flocculated system.",
-        note_ar: "F = V_f / V_o = 60 / 100 = 0.6. ووفقاً للشريحة 32، فإن ارتفاع حجم الراسب (F حتى 0.6) يميز النظام المتندف (Flocculated system)."
+        note_en: "F = V_f / V_o = 60 / 100 = 0.6. A high sediment volume (F up to 0.6) is characteristic of a flocculated system.",
+        note_ar: "F = V_f / V_o = 60 / 100 = 0.6. ارتفاع حجم الراسب (F حتى 0.6) يميز النظام المتندف (Flocculated system)."
     },
     {
         id: "q58",
@@ -1640,8 +1640,8 @@ questions: [
 
         correct: 0,
 
-        note_en: "F = 5 / 50 = 0.1. Slide 32 notes that a low final sediment volume (F as low as 0.1) is observed in a deflocculated system.",
-        note_ar: "F = 5 / 50 = 0.1. وتشير الشريحة 32 إلى أن انخفاض الحجم النهائي للراسب (F قد تصل إلى 0.1) يُلاحظ في النظام غير المتندف (Deflocculated system)."
+        note_en: "F = 5 / 50 = 0.1. A low final sediment volume (F as low as 0.1) is observed in a deflocculated system.",
+        note_ar: "F = 5 / 50 = 0.1. انخفاض الحجم النهائي للراسب (F قد تصل إلى 0.1) يُلاحظ في النظام غير المتندف (Deflocculated system)."
     },
     {
         id: "q59",
@@ -1724,8 +1724,8 @@ questions: [
 
         correct: 0,
 
-        note_en: "Slide 33 highlights two considerations: Speed (a slow sedimentation rate is desirable -> 'deflocculated') and Reversibility (key to ensure reproducible dosing -> 'flocculated'). Formulation optimizes and balances both.",
-        note_ar: "تبرز الشريحة 33 عاملين: السرعة (يفضَّل معدل ترسيب بطيء -> 'deflocculated') وقابلية الانعكاس (أساسية لضمان تكرار الجرعة بدقة -> 'flocculated')، وتعمل الصياغة على الموازنة بينهما."
+        note_en: "Two considerations: speed (a slow sedimentation rate is desirable -> 'deflocculated') and Reversibility (key to ensure reproducible dosing -> 'flocculated'). Formulation optimizes and balances both.",
+        note_ar: "عاملان: السرعة (يفضَّل معدل ترسيب بطيء -> 'deflocculated') وقابلية الانعكاس (أساسية لضمان تكرار الجرعة بدقة -> 'flocculated')، وتعمل الصياغة على الموازنة بينهما."
     },
     {
         id: "q62",
@@ -1872,8 +1872,8 @@ questions: [
     {
         id: "q67",
 
-        info_en: "The viscosity vs. shear rate graph on Slide 35 contrasts shear-thinning and shear-thickening curves.",
-        info_ar: "يقارن الرسم البياني للزوجة مقابل معدل القص في الشريحة 35 بين منحنى الترقق بالقص ومنحنى التثخن بالقص.",
+        info_en: "The viscosity vs. shear rate graph contrasts shear-thinning and shear-thickening curves.",
+        info_ar: "يقارن الرسم البياني للزوجة مقابل معدل القص بين منحنى الترقق بالقص ومنحنى التثخن بالقص.",
 
         q_en: "According to the viscosity versus shear rate plot, how do shear-thinning and shear-thickening behaviors differ as shear rate increases?",
         q_ar: "وفقاً للرسم البياني للزوجة مقابل معدل القص، كيف يختلف سلوك الترقق بالقص (shear-thinning) عن التثخن بالقص (shear-thickening) مع زيادة معدل القص؟",
@@ -1922,8 +1922,8 @@ questions: [
 
         correct: 1,
 
-        note_en: "Slide 36 states that viscosity can be evaluated using a viscometer = rheometer (illustrated with a spindle-type rotational viscometer).",
-        note_ar: "تنص الشريحة 36 على أنه يمكن تقييم اللزوجة باستخدام مقياس اللزوجة = الريومتر (viscometer = rheometer)."
+        note_en: "Viscosity can be evaluated using a viscometer = rheometer (e.g., a spindle-type rotational viscometer).",
+        note_ar: "يمكن تقييم اللزوجة باستخدام مقياس اللزوجة = الريومتر (viscometer = rheometer)."
     },
     {
         id: "q69",

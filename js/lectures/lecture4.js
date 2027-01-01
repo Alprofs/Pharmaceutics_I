@@ -432,8 +432,8 @@ questions: [
     {
         id: "q16",
 
-        info_en: "Among oral suspensions shown in the lecture, Fluconazole (Derocon) is an antifungal, Amoxicillin is an antibiotic, and Antacid suspension is used for acid relief.",
-        info_ar: "من أمثلة المعلقات الفموية في المحاضرة: فلوكونازول (ديروكون) مضاد للفطريات، أموكسيسيلين مضاد حيوي، ومعلق مضاد الحموضة.",
+        info_en: "Among oral suspensions: fluconazole (Derocon) is an antifungal, amoxicillin is an antibiotic, and antacid suspension is used for acid relief.",
+        info_ar: "من أمثلة المعلقات الفموية: فلوكونازول (ديروكون) مضاد للفطريات، أموكسيسيلين مضاد حيوي، ومعلق مضاد الحموضة.",
 
         q_en: "Which of the following drugs is used as an oral antifungal suspension?",
         q_ar: "أي من الأدوية التالية يُستخدم كمعلق فموي مضاد للفطريات (Antifungal)؟",
@@ -595,7 +595,7 @@ questions: [
         correct: 3,
 
         note_en: "Prednisolone Acetate 1% is presented as a sterile ophthalmic suspension.",
-        note_ar: "بريدنيزولون أسيتات 1% يرد في المحاضرة كمعلق عيني معقم (Ophthalmic suspension)."
+        note_ar: "بريدنيزولون أسيتات 1% معلق عيني معقم (Ophthalmic suspension)."
     },
 
     // ==================== Section 4: Advantages, Disadvantages, and Suspension Stability ====================
@@ -798,8 +798,8 @@ questions: [
     {
         id: "q29",
 
-        info_en: "As noted in the lecture pop quiz, requiring excipients to control particle sedimentation is one of the disadvantages of pharmaceutical suspensions.",
-        info_ar: "كما ورد في اختبار المحاضرة، فإن الحاجة إلى سواغات للتحكم في ترسيب الجسيمات تُعد من عيوب المعلقات الصيدلانية.",
+        info_en: "Requiring excipients to control particle sedimentation is one of the disadvantages of pharmaceutical suspensions.",
+        info_ar: "الحاجة إلى سواغات للتحكم في ترسيب الجسيمات تُعد من عيوب المعلقات الصيدلانية.",
 
         q_en: "Which of the following is considered a disadvantage of pharmaceutical suspensions?",
         q_ar: "أيٌّ مما يلي يُعد من عيوب المعلقات الصيدلانية؟",
@@ -1386,7 +1386,7 @@ questions: [
 
         correct: 1,
 
-        note_en: "As emphasized in the lecture, suspension stability is far more dependent on particle properties than on medium properties (particles properties >> medium properties).",
+        note_en: "Suspension stability is far more dependent on particle properties than on medium properties (particle properties >> medium properties).",
         note_ar: "يعتمد ثبات المعلق على خصائص الجسيمات بدرجة أكبر بكثير من خصائص الوسط (particles properties >> medium properties)."
     },
     {
@@ -2032,14 +2032,14 @@ questions: [
 
         correct: 1,
 
-        note_en: "As shown in the lecture comparison images (slides 31 and 32), the flocculated bottle has a high-volume loosely packed sediment and clear supernatant, while the deflocculated bottle has a low-volume dense sediment and initially turbid supernatant.",
-        note_ar: "كما توضح صور المقارنة في المحاضرة، يتميز النظام المتلبد براسب كبير الحجم مفكك وسائل علوي صافٍ، بينما يتميز غير المتلبد براسب قليل الحجم كثيف وسائل عكر في البداية."
+        note_en: "The flocculated bottle has a high-volume loosely packed sediment and clear supernatant, while the deflocculated bottle has a low-volume dense sediment and initially turbid supernatant.",
+        note_ar: "يتميز النظام المتلبد براسب كبير الحجم مفكك وسائل علوي صافٍ، بينما يتميز غير المتلبد براسب قليل الحجم كثيف وسائل عكر في البداية."
     },
     {
         id: "q73",
 
-        info_en: "As tested in the lecture pop quiz, a characteristic of a deflocculated system is that particles form a dense sediment that is hard to redisperse.",
-        info_ar: "كما ورد في اختبار المحاضرة، من خصائص النظام غير المتلبد أن الجسيمات تكوّن راسباً كثيفاً يصعب إعادة تشتيته.",
+        info_en: "A characteristic of a deflocculated system is that particles form a dense sediment that is hard to redisperse.",
+        info_ar: "من خصائص النظام غير المتلبد أن الجسيمات تكوّن راسباً كثيفاً يصعب إعادة تشتيته.",
 
         q_en: "Which of the following is a characteristic of a deflocculated system?",
         q_ar: "أيٌّ مما يلي يُعد من خصائص النظام غير المتلبد (Deflocculated system)؟",
@@ -2066,8 +2066,8 @@ questions: [
     {
         id: "q74",
 
-        info_en: "In the schematic time-course diagram of flocculated vs deflocculated systems (Slide 31), System 1 (a, b, c) shows a small growing dense sediment with a turbid supernatant in (b), representing a deflocculated system, while System 2 (d, e, f) shows rapid settling into a tall sediment column with a clear supernatant, representing a flocculated system.",
-        info_ar: "في الرسم التوضيحي للزمن (شريحة 31)، يظهر النظام 1 (a, b, c) راسباً صغيراً كثيفاً مع سائل علوي عكر في (b) وهو النظام غير المتلبد، بينما يظهر النظام 2 (d, e, f) ترسيباً سريعاً إلى راسب مرتفع الحجم مع سائل علوي صافٍ وهو النظام المتلبد.",
+        info_en: "In the schematic time-course diagram of flocculated vs deflocculated systems, System 1 (a, b, c) shows a small growing dense sediment with a turbid supernatant in (b), representing a deflocculated system, while System 2 (d, e, f) shows rapid settling into a tall sediment column with a clear supernatant, representing a flocculated system.",
+        info_ar: "في الرسم التوضيحي للزمن، يظهر النظام 1 (a, b, c) راسباً صغيراً كثيفاً مع سائل علوي عكر في (b) وهو النظام غير المتلبد، بينما يظهر النظام 2 (d, e, f) ترسيباً سريعاً إلى راسب مرتفع الحجم مع سائل علوي صافٍ وهو النظام المتلبد.",
 
         q_en: "In a time-course sedimentation comparison, a system whose supernatant stays turbid during settling and ends with a very small sediment height is:",
         q_ar: "في مقارنة الترسيب عبر الزمن، النظام الذي يبقى سائله العلوي عكراً أثناء الترسيب وينتهي بارتفاع راسب صغير جداً هو:",
