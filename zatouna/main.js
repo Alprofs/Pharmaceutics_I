@@ -220,7 +220,7 @@ function renderQuestion() {
 
     const qTxt = document.getElementById('q-txt');
     qTxt.setAttribute('dir', 'ltr');
-    qTxt.textContent = q.stem;
+    qTxt.innerHTML = formatText(q.stem);
 
     const optBox = document.getElementById('opt-box');
     optBox.innerHTML = '';
@@ -230,7 +230,7 @@ function renderQuestion() {
         b.type = 'button';
         b.className = 'option-btn';
         b.setAttribute('dir', 'ltr');
-        b.innerHTML = '<span class="opt-letter">' + 'ABCD'[i] + '</span><span class="opt-text">' + esc(o.text) + '</span>';
+        b.innerHTML = '<span class="opt-letter">' + 'ABCD'[i] + '</span><span class="opt-text">' + formatText(o.text) + '</span>';
         b.addEventListener('click', () => selectOption(b, i));
         optBox.appendChild(b);
     });
@@ -239,11 +239,11 @@ function renderQuestion() {
     ansBox.classList.remove('open');
     const ansText = document.getElementById('ans-text');
     ansText.setAttribute('dir', 'ltr');
-    ansText.textContent = q.ans;
+    ansText.innerHTML = formatText(q.ans);
 
     const hint = document.getElementById('hint-content');
     hint.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
-    hint.textContent = q.hint[currentLang];
+    hint.innerHTML = formatText(q.hint[currentLang]);
     document.getElementById('hint-box').style.display = q.hint[currentLang] ? 'block' : 'none';
 
     document.getElementById('prev-btn').disabled = currentIndex === 0;
