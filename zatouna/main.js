@@ -60,6 +60,16 @@ function esc(str) {
         .replace(/>/g, '&gt;');
 }
 
+function formatText(str) {
+    if (str == null) return '';
+    return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/\*\*(.+?)\*\*/g, '<span class="hl-correct">$1</span>')
+        .replace(/\*(.+?)\*/g, '<span class="hl-pink">$1</span>');
+}
+
 // ==========================================================================
 // Language
 // ==========================================================================
