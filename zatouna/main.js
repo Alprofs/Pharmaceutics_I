@@ -23,7 +23,9 @@ const uiStrings = {
         noQuestions: "No questions for this lecture yet.",
         pointWord: "points",
         termWord: "terms",
-        qWord: "questions"
+        qWord: "questions",
+        tapReveal: "Tap to reveal the term",
+        tapHide: "Tap to hide"
     },
     ar: {
         pill: "زتونة الفاينل",
@@ -40,7 +42,9 @@ const uiStrings = {
         noQuestions: "لا توجد أسئلة لهذه المحاضرة.",
         pointWord: "نقطة",
         termWord: "مصطلح",
-        qWord: "سؤال"
+        qWord: "سؤال",
+        tapReveal: "اضغط لتعرف المصطلح",
+        tapHide: "اضغط للإخفاء"
     }
 };
 
@@ -162,9 +166,16 @@ function renderRevision() {
                 '<div class="rev-section-body">';
         lec.terms.forEach(term => {
             termsHTML +=
-                '<div class="rev-info-box" style="border-inline-start:5px solid #CE82FF;">' +
-                    '<div class="rev-node-title" style="color:#8549BA;">' + esc(term.name) + '</div>' +
-                    '<div class="rev-node-content">' + esc(term.def) + '</div>' +
+                '<div class="rev-flip-card term-card" role="button" tabindex="0" onclick="this.classList.toggle(\'open\')" style="border-inline-start:5px solid #CE82FF;">' +
+                    '<div class="term-def">' + esc(term.def) + '</div>' +
+                    '<div class="term-curtain">' +
+                        '<span class="term-name">' + esc(term.name) + '</span>' +
+                        '<span class="term-cta">' +
+                            '<span class="cta-closed">' + t().tapReveal + '</span>' +
+                            '<span class="cta-open">' + t().tapHide + '</span>' +
+                            '<span class="rev-flip-icon">▾</span>' +
+                        '</span>' +
+                    '</div>' +
                 '</div>';
         });
         termsHTML += '</div></div>';
