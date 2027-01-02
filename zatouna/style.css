@@ -1227,3 +1227,95 @@ body {
 .term-card.open .cta-closed { display: none; }
 .term-card .rev-flip-icon { background: #CE82FF; }
 .term-card:active { transform: translateY(1px); }
+
+/* ==========================================================================
+   Review: explanation, real tables, terminology table
+   ========================================================================== */
+.rev-para {
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.8;
+    color: var(--text-dark);
+    margin: 0;
+    unicode-bidi: plaintext;
+    text-align: start;
+}
+.rev-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    background: #fff;
+}
+.rev-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 13.5px;
+}
+.rev-table thead th {
+    background: #F4F7FB;
+    color: var(--text-dark);
+    font-weight: 900;
+    text-align: start;
+    padding: 9px 10px;
+    border-bottom: 2px solid var(--border-color);
+    white-space: normal;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+.rev-table tbody td,
+.rev-table tbody th {
+    padding: 9px 10px;
+    border-bottom: 1px solid #EFEFEF;
+    vertical-align: top;
+    font-weight: 600;
+    line-height: 1.55;
+    text-align: start;
+    white-space: normal;
+    unicode-bidi: plaintext;
+}
+.rev-table tbody th {
+    font-weight: 900;
+    color: var(--text-dark);
+    background: #FBFAFF;
+}
+.rev-table tbody tr:last-child td,
+.rev-table tbody tr:last-child th { border-bottom: none; }
+.terms-table { font-size: 13px; }
+.terms-table tbody th {
+    width: 38%;
+    color: #8549BA;
+    background: #FBF7FF;
+}
+.terms-table tbody td { color: var(--text-dark); }
+
+/* Multiple-choice options */
+.option-btn .opt-letter {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: #F0F0F0;
+    color: #777;
+    font-size: 13px;
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-inline-end: 10px;
+}
+.option-btn .opt-text { flex: 1 1 auto; white-space: normal; unicode-bidi: plaintext; }
+.option-btn.opt-correct {
+    border-color: var(--duo-green);
+    border-bottom-color: var(--duo-green-dark);
+    background: #F1FBE9;
+}
+.option-btn.opt-correct .opt-letter { background: var(--duo-green); color: #fff; }
+.option-btn.opt-wrong {
+    border-color: var(--duo-red);
+    border-bottom-color: var(--duo-red-dark);
+    background: #FFF1F1;
+}
+.option-btn.opt-wrong .opt-letter { background: var(--duo-red); color: #fff; }

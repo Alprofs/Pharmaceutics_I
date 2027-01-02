@@ -24,8 +24,8 @@ const uiStrings = {
         pointWord: "points",
         termWord: "terms",
         qWord: "questions",
-        tapReveal: "Tap to reveal the term",
-        tapHide: "Tap to hide"
+        termCol: "Term",
+        defCol: "Definition"
     },
     ar: {
         pill: "زتونة الفاينل",
@@ -43,8 +43,8 @@ const uiStrings = {
         pointWord: "نقطة",
         termWord: "مصطلح",
         qWord: "سؤال",
-        tapReveal: "اضغط لتعرف المصطلح",
-        tapHide: "اضغط للإخفاء"
+        termCol: "المصطلح",
+        defCol: "التعريف"
     }
 };
 
@@ -144,9 +144,21 @@ function renderRevision() {
     lec.points.forEach((p, index) => {
         const color = SECTION_COLORS[index % SECTION_COLORS.length];
         let items = '';
-        p.bullets[currentLang].forEach(b => {
-            items += '<li>' + esc(b) + '</li>';
-        });
+        p.bullets[currentLang].forEach(b => { items += '<li>' + esc(b) + '</li>'; });
+
+        let tableHTML = '';
+        if (p.table) {
+            const tb = p.table[currentLang];
+            let head = '';
+            tb.head.forEach(h => { head += '<th>' + esc(h) + '</th>'; });
+            let rows = '';
+            tb.rows.forEach(r => {
+                rows += '<tr>' + r.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>';
+            });
+            tableHTML = '<div class="rev-table-wrap"><table class="rev-table"><thead><tr>' + head +
+                        '</tr></thead><tbody>' + rows + '</tbody></table></div>';
+        }
+
         html +=
             '<div class="rev-section-card" style="border-color:' + color + '; box-shadow:0 4px 0 ' + color + ';">' +
                 '<div class="rev-section-title" style="background:' + color + ';">' +
@@ -154,32 +166,27 @@ function renderRevision() {
                     '<span>' + esc(p.title[currentLang]) + '</span>' +
                 '</div>' +
                 '<div class="rev-section-body">' +
-                    '<ul class="rev-bullets" style="--dot:' + color + ';">' + items + '</ul>' +
+                    '<p class="rev-para">' + esc(p.para[currentLang]) + '</p>' +
+                    (items ? '<ul class="rev-bullets" style="--dot:' + color + ';">' + items + '</ul>' : '') +
+                    tableHTML +
                 '</div>' +
             '</div>';
     });
 
     if (lec.terms.length) {
-        let termsHTML =
+        let rows = '';
+        lec.terms.forEach(term => {
+            rows += '<tr><th scope="row">' + esc(term.name) + '</th><td>' + esc(term.def) + '</td></tr>';
+        });
+        html +=
             '<div class="rev-section-card" style="border-color:#CE82FF; box-shadow:0 4px 0 #CE82FF;">' +
                 '<div class="rev-section-title" style="background:#CE82FF;">' + t().termsTitle + '</div>' +
-                '<div class="rev-section-body">';
-        lec.terms.forEach(term => {
-            termsHTML +=
-                '<div class="rev-flip-card term-card" role="button" tabindex="0" onclick="this.classList.toggle(\'open\')" style="border-inline-start:5px solid #CE82FF;">' +
-                    '<div class="term-def">' + esc(term.def) + '</div>' +
-                    '<div class="term-curtain">' +
-                        '<span class="term-name">' + esc(term.name) + '</span>' +
-                        '<span class="term-cta">' +
-                            '<span class="cta-closed">' + t().tapReveal + '</span>' +
-                            '<span class="cta-open">' + t().tapHide + '</span>' +
-                            '<span class="rev-flip-icon">▾</span>' +
-                        '</span>' +
-                    '</div>' +
-                '</div>';
-        });
-        termsHTML += '</div></div>';
-        html += termsHTML;
+                '<div class="rev-section-body">' +
+                    '<div class="rev-table-wrap"><table class="rev-table terms-table"><thead><tr><th>' +
+                        t().termCol + '</th><th>' + t().defCol + '</th></tr></thead><tbody>' + rows +
+                    '</tbody></table></div>' +
+                '</div>' +
+            '</div>';
     }
 
     board.innerHTML = html;
@@ -215,6 +222,19 @@ function renderQuestion() {
     qTxt.setAttribute('dir', 'ltr');
     qTxt.textContent = q.stem;
 
+    const optBox = document.getElementById('opt-box');
+    optBox.innerHTML = '';
+    optBox.dataset.answered = '0';
+    q.options.forEach((o, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'option-btn';
+        b.setAttribute('dir', 'ltr');
+        b.innerHTML = '<span class="opt-letter">' + 'ABCD'[i] + '</span><span class="opt-text">' + esc(o.text) + '</span>';
+        b.addEventListener('click', () => selectOption(b, i));
+        optBox.appendChild(b);
+    });
+
     const ansBox = document.getElementById('ans-box');
     ansBox.classList.remove('open');
     const ansText = document.getElementById('ans-text');
@@ -228,6 +248,21 @@ function renderQuestion() {
 
     document.getElementById('prev-btn').disabled = currentIndex === 0;
     document.getElementById('next-btn').disabled = currentIndex === total - 1;
+    document.querySelector('.quiz-scroll-body').scrollTop = 0;
+}
+
+function selectOption(btn, index) {
+    const lec = allLectures.find(l => l.id === currentLectureId);
+    const q = lec.questions[currentIndex];
+    const optBox = document.getElementById('opt-box');
+    if (optBox.dataset.answered === '1') return;
+    optBox.dataset.answered = '1';
+
+    Array.from(optBox.children).forEach((b, i) => {
+        if (q.options[i].correct) b.classList.add('opt-correct');
+        else if (b === btn) b.classList.add('opt-wrong');
+    });
+    document.getElementById('ans-box').classList.add('open');
 }
 
 function goPrev() {
